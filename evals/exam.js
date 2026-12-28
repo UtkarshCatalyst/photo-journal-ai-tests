@@ -67,6 +67,7 @@ async function main([kind = 'text', split = 'test', only]) {
   }
   console.table(report);
   if (split === 'test' && !only) {
+    fs.mkdirSync(path.join(ROOT, 'results'), { recursive: true });
     fs.writeFileSync(path.join(ROOT, 'results', `judge-exam-${kind}.json`), `${JSON.stringify({ report, rows }, null, 1)}\n`);
   }
 }

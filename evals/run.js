@@ -22,6 +22,7 @@ async function main([suiteName, version, name = version]) {
     }
   }
   const file = path.join(ROOT, 'results', `${name}.json`);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, `${JSON.stringify({ suite: suiteName, version, rows }, null, 1)}\n`);
   console.log(`\n${Math.round(passRate(rows) * 100)}% passed. Saved in results/${name}.json`);
 }

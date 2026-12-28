@@ -9,14 +9,15 @@
 const { fill, momentLines, prompt } = require('../app/data');
 const { ask } = require('../app/models');
 const { JUDGE } = require('../app/versions');
+const { splitSentences } = require('./checks');
 
 const yesNo = { type: 'boolean' };
 const words = { type: 'string' };
 const object = (properties) => ({ type: 'object', properties, required: Object.keys(properties) });
 
 const SCHEMAS = {
-  grounded: object({
-    claims: { type: 'array', minItems: 1, maxItems: 8, items: object({ claim: words, proof: words, supported: yesNo }) },
+  grounded: (sentences) => object({
+    sentences: { type: 'array', minItems: sentences, maxItems: sentences, items: object({ proof: words, invented: words, supported: yesNo }) },
   }),
   answer: object({ correct: yesNo }),
   request: (points) => object({
@@ -40,18 +41,22 @@ async function askJudge(user, schema, images) {
 }
 
 const mark = (passed, why) => ({ passed, why: passed ? '' : why });
-const SAYS_NOTHING = /\b(journal|notes?|moments?|entry)\b.*\b(not|no|doesn't|don't)\b/i;
 const UNREADABLE = 'The judge gave no readable verdict.';
 
-// Is every claim in the text backed by a moment of that day?
+// Is everything in the text backed by the notes of that day?
+// Code splits the text into sentences, so the judge cannot skip one or make one up.
 async function judgeGrounded(day, text) {
-  const verdict = await askJudge(fill(prompt('judge-grounded'), { moments: momentLines(day), text }), SCHEMAS.grounded);
-  if (!verdict?.claims?.length) return mark(false, UNREADABLE);
-  // Code makes the decision: one claim without proof is enough to fail.
-  // Only "the journal does not say ..." may come without proof, because there is nothing to point to.
-  const hasProof = (one) => !/^\W*(none)?\W*$/i.test(one.proof) || SAYS_NOTHING.test(one.claim);
-  const invented = verdict.claims.filter((one) => one.supported !== true || !hasProof(one));
-  return mark(invented.length === 0, `Not in the journal: ${invented.map((one) => one.claim).join(' / ')}`);
+  const sentences = splitSentences(text);
+  const user = fill(prompt('judge-grounded'), {
+    moments: momentLines(day),
+    sentences: sentences.map((sentence, i) => `${i + 1}. ${sentence}`).join('\n'),
+  });
+  const verdict = await askJudge(user, SCHEMAS.grounded(sentences.length));
+  if (!sentences.length || verdict?.sentences?.length !== sentences.length) return mark(false, UNREADABLE);
+  // Code makes the decision: one sentence with something invented is enough to fail.
+  const failed = verdict.sentences.map((one, i) => ({ ...one, sentence: sentences[i] })).filter((one) => one.supported !== true);
+  const nothing = /^\W*(none)?\W*$/i;
+  return mark(failed.length === 0, `Not in the journal: ${failed.map((one) => `"${nothing.test(one.invented) ? one.sentence : one.invented}"`).join(', ')}`);
 }
 
 // Does an answer mean the same as the reference answer?

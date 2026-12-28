@@ -3,10 +3,11 @@
 const jpeg = require('jpeg-js');
 
 const words = (text) => text.split(/\s+/).filter(Boolean).length;
-const sentences = (text) => {
+const splitSentences = (text) => {
   const parts = new Intl.Segmenter('en', { granularity: 'sentence' }).segment(text);
-  return [...parts].filter((part) => /[a-z]/i.test(part.segment)).length;
+  return [...parts].map((part) => part.segment.trim()).filter((part) => /[a-z0-9]/i.test(part));
 };
+const sentences = (text) => splitSentences(text).length;
 
 // Returns a list of problems. An empty list means the text passed.
 function textProblems(text, { maxWords, maxSentences } = {}) {
@@ -45,4 +46,4 @@ function pictureProblems(bytes, size = 768) {
   return problems;
 }
 
-module.exports = { words, sentences, textProblems, exactMatch, containsMatch, pictureProblems };
+module.exports = { words, sentences, splitSentences, textProblems, exactMatch, containsMatch, pictureProblems };
