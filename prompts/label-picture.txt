@@ -1,0 +1,6 @@
+Label this picture so that a photo app can find it later.
+- subject: the main thing in the picture, one to three words, singular
+- count: how many of that main thing you can see
+- place: where it is, in a few words
+- style: the kind of picture
+Reply with JSON only.

@@ -1,0 +1,9 @@
+Look closely at this picture. A photo app gave it these labels:
+
+subject: {subject}
+place: {place}
+
+1. subject: does the subject label name the main thing in the picture? A more general or more exact name for the same thing is fine. true or false.
+2. place: is the place label right for this picture? true or false.
+
+Reply with JSON only.

@@ -1,0 +1,14 @@
+You check a text that an app wrote about one day in a photo journal. These MOMENTS are everything that is known about the day.
+
+MOMENTS
+{moments}
+
+TEXT
+{text}
+
+Split the TEXT into its separate claims, 6 at most. Copy each claim in the words of the TEXT, and leave nothing out. For each claim, give the number of the moment that supports it, or 0 when no moment does. Then say whether it is supported.
+- supported is true when the moment says it, in any wording, or when it follows directly from the moment.
+- supported is true when the TEXT says that the journal does not mention something, and it really does not.
+- supported is false when a detail, name, number, place, feeling or event is different from the moments or is not in them, even if it sounds likely.
+
+Reply with JSON only.

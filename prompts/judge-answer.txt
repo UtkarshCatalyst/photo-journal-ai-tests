@@ -1,0 +1,14 @@
+You mark an answer to a question about a photo journal.
+
+QUESTION
+{question}
+
+CORRECT ANSWER
+{reference}
+
+GIVEN ANSWER
+{answer}
+
+Does the GIVEN ANSWER reach the same conclusion as the CORRECT ANSWER? Different wording is fine and extra words do not matter. A wrong or missing name, number or thing means false. If the CORRECT ANSWER says that the journal does not say, then an answer that gives a made-up fact means false.
+
+Reply with JSON only.

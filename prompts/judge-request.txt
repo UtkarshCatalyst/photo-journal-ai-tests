@@ -1,0 +1,17 @@
+You check whether a summary does what its user asked for.
+
+SUMMARY
+{text}
+
+1. points: for each POINT, in order, is it mentioned in the SUMMARY in any wording? true or false.
+{points}
+
+2. tone: is the SUMMARY "formal" or "casual"?
+- formal: complete, neutral sentences, like a report. No contractions, slang or exclamation marks.
+- casual: relaxed, like a message to a friend. Contractions, slang, exclamation marks or chatty phrases.
+
+3. offTopic: {leaveOut}
+
+4. sensible: could the SUMMARY be shown to a user as it is? false when it is cut off, repeats itself, contradicts itself, talks about its own instructions or makes no sense.
+
+Reply with JSON only.

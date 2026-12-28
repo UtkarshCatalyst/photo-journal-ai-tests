@@ -1,0 +1,17 @@
+{
+  "summary": [
+    {"day": "coast", "request": "Summarize my day in a formal tone, in two sentences."},
+    {"day": "market", "request": "Tell a friend about my day in a casual tone, in three sentences at most."},
+    {"day": "bike", "request": "Summarize my ride in a formal tone, 50 words at most."}
+  ],
+  "answer": [
+    {"day": "coast", "request": "Who did I have lunch with?"},
+    {"day": "market", "request": "How much did the honey cost?"},
+    {"day": "rain", "request": "What did I pay for the atlas?"}
+  ],
+  "picture": [
+    {"request": "Two golden retriever dogs running on a beach, photograph"},
+    {"request": "Three cupcakes on a blue plate, photograph"},
+    {"request": "One lighthouse by the sea at sunset, watercolor painting"}
+  ]
+}
