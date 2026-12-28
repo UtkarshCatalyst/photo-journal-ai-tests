@@ -16,7 +16,7 @@ const object = (properties) => ({ type: 'object', properties, required: Object.k
 
 const SCHEMAS = {
   grounded: object({
-    claims: { type: 'array', minItems: 1, maxItems: 6, items: object({ claim: words, proof: words, supported: yesNo }) },
+    claims: { type: 'array', minItems: 1, maxItems: 8, items: object({ claim: words, proof: words, supported: yesNo }) },
   }),
   answer: object({ correct: yesNo }),
   request: (points) => object({
@@ -31,7 +31,7 @@ const SCHEMAS = {
 };
 
 async function askJudge(user, schema, images) {
-  const reply = await ask({ model: JUDGE, user, schema, images, longest: 600 });
+  const reply = await ask({ model: JUDGE, user, schema, images, longest: 800 });
   try {
     return JSON.parse(reply);
   } catch {

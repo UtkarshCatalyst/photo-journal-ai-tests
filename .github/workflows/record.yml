@@ -14,9 +14,10 @@ jobs:
       fail-fast: false
       matrix:
         task:
-          - { name: practice, run: "node evals/exam.js text practice" }
-          - { name: practice-pictures, run: "node evals/exam.js picture practice" }
-          - { name: probe-v1, run: "node evals/run.js question answer-v1" }
+          - { name: practice-grounded, run: "node evals/exam.js text practice grounded" }
+          - { name: exam-picture, run: "node evals/exam.js picture test" }
+          - { name: picture-v1, run: "node evals/run.js picture picture-v1" }
+          - { name: picture-v2, run: "node evals/run.js picture picture-v2" }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

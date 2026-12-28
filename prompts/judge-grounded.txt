@@ -6,7 +6,7 @@ MOMENTS
 TEXT
 {text}
 
-Split the TEXT into its separate claims, 6 at most. A claim says one thing that happened or was so, as a full statement in the words of the TEXT. Leave nothing out.
+Split the TEXT into its separate claims, 8 at most. Each claim is one short, full statement about one thing: one event, one detail or one feeling. Split joined sentences: "You baked bread with Ana and felt happy" has two claims, "You baked bread with Ana" and "You felt happy". Leave nothing out.
 For each claim, first give the proof: copy the words from the MOMENTS that it is based on, from one or more moments, or write "none". Then say whether it is supported.
 - supported is true when the MOMENTS say it in any wording, or when it follows from them, also from two moments together or from their order.
 - supported is true when the claim is that the journal does not say something, and it really does not.
