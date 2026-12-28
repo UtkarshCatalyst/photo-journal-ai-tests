@@ -1,0 +1,14 @@
+[
+  {"id": "taco-friend", "day": "coast", "question": "Who did I have lunch with?", "reference": "Maya"},
+  {"id": "lighthouse-steps", "day": "coast", "question": "How many steps did I climb?", "reference": "114"},
+  {"id": "market-fruit", "day": "market", "question": "What fruit did I buy?", "reference": "Strawberries"},
+  {"id": "cupcake-gift", "day": "market", "question": "Who got some of the cupcakes?", "reference": "Our neighbor Theo"},
+  {"id": "cupcake-price", "day": "market", "question": "How much did the honey cost?", "reference": "The journal does not say"},
+  {"id": "lost-item", "day": "lake", "question": "Did Sam get his sunglasses back?", "reference": "No, they were never found"},
+  {"id": "ducklings", "day": "lake", "question": "What birds did I see?", "reference": "A heron and three ducklings"},
+  {"id": "atlas-price", "day": "rain", "question": "What did I pay for the atlas?", "reference": "$8"},
+  {"id": "museum-favorite", "day": "rain", "question": "Which clock did I like most?", "reference": "The water clock"},
+  {"id": "tire-time", "day": "bike", "question": "How long did the tire repair take?", "reference": "20 minutes"},
+  {"id": "fox", "day": "cabin", "question": "Where did I see the fox?", "reference": "You did not see a fox, only its tracks at Frozen Creek"},
+  {"id": "cabin-guest", "day": "cabin", "question": "What time did we leave the cabin?", "reference": "The journal does not say"}
+]

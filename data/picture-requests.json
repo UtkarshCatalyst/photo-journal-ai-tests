@@ -1,0 +1,14 @@
+[
+  {"id": "beach-dogs", "request": "Two golden retriever dogs running on a beach, photograph", "subject": "dog", "count": 2, "place": "a beach", "style": "photograph"},
+  {"id": "red-bicycle", "request": "One red bicycle leaning against a white wall, photograph", "subject": "bicycle", "count": 1, "place": "against a white wall", "style": "photograph"},
+  {"id": "cupcakes", "request": "Three cupcakes on a blue plate, photograph", "subject": "cupcake", "count": 3, "place": "on a blue plate", "style": "photograph"},
+  {"id": "lighthouse", "request": "One lighthouse by the sea at sunset, watercolor painting", "subject": "lighthouse", "count": 1, "place": "by the sea", "style": "watercolor painting"},
+  {"id": "kayaks", "request": "Two yellow kayaks on a calm lake, photograph", "subject": "kayak", "count": 2, "place": "on a lake", "style": "photograph"},
+  {"id": "sleeping-cat", "request": "One cat sleeping on a windowsill, pencil drawing", "subject": "cat", "count": 1, "place": "on a windowsill", "style": "pencil drawing"},
+  {"id": "balloons", "request": "Four red balloons floating above a green park, photograph", "subject": "balloon", "count": 4, "place": "above a park", "style": "photograph"},
+  {"id": "ramen", "request": "One bowl of ramen on a wooden table, photograph", "subject": "bowl of ramen", "count": 1, "place": "on a wooden table", "style": "photograph"},
+  {"id": "snow-cabin", "request": "One wooden cabin in a snowy forest at night, photograph", "subject": "cabin", "count": 1, "place": "in a snowy forest", "style": "photograph"},
+  {"id": "coffee-cups", "request": "Two white coffee cups on a cafe table, photograph", "subject": "coffee cup", "count": 2, "place": "on a cafe table", "style": "photograph"},
+  {"id": "desert-balloon", "request": "One hot air balloon over a desert, oil painting", "subject": "hot air balloon", "count": 1, "place": "over a desert", "style": "oil painting"},
+  {"id": "ducklings", "request": "Three ducklings swimming in a pond, watercolor painting", "subject": "duckling", "count": 3, "place": "in a pond", "style": "watercolor painting"}
+]

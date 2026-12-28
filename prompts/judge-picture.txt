@@ -1,0 +1,9 @@
+Look closely at this picture.
+
+1. count: how many of this can you see: {subject}? Count each one, also when it is partly hidden. 0 when there is none.
+2. place: is it {place}? true or false.
+3. style: does the picture look like a {style}? true or false.
+4. flaws: name anything that is clearly broken in the picture, such as a body with a missing or extra part, an object that melts into another, or a smeared area. Write "none" when it looks right.
+5. usable: would a user be happy to keep this picture in a photo journal? false when a flaw is easy to see.
+
+Reply with JSON only.

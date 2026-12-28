@@ -1,0 +1,38 @@
+[
+  {"id": "coast", "title": "Tide pools and an old lighthouse", "date": "2026-05-09", "moments": [
+    {"time": "7:40 AM", "place": "Kelp Point", "note": "Low tide. Found two orange sea stars and a hermit crab."},
+    {"time": "10:15 AM", "place": "Kelp Point", "note": "Dogs Biscuit and Olive chased waves on the beach."},
+    {"time": "12:30 PM", "place": "Dockside Shack", "note": "Fish tacos with Maya. The mango salsa was the best part."},
+    {"time": "5:50 PM", "place": "Old Harbor Lighthouse", "note": "Climbed 114 steps to the top. Watched the sunset."}
+  ]},
+  {"id": "market", "title": "Farmers market and baking", "date": "2026-05-16", "moments": [
+    {"time": "9:00 AM", "place": "Elm Street Market", "note": "Bought strawberries, basil and a jar of clover honey."},
+    {"time": "10:20 AM", "place": "Elm Street Market", "note": "A street musician played the accordion."},
+    {"time": "2:00 PM", "place": "Home", "note": "Baked strawberry cupcakes. The first batch burned, the second was good."},
+    {"time": "6:30 PM", "place": "Home", "note": "Took six cupcakes to our neighbor Theo."}
+  ]},
+  {"id": "lake", "title": "Kayaks on Mirror Lake", "date": "2026-06-06", "moments": [
+    {"time": "8:30 AM", "place": "Mirror Lake", "note": "Rented two yellow kayaks with my brother Sam."},
+    {"time": "9:45 AM", "place": "Mirror Lake", "note": "Saw a heron and three ducklings near the reeds."},
+    {"time": "11:10 AM", "place": "Mirror Lake", "note": "Sam dropped his sunglasses in the water. We never found them."},
+    {"time": "1:00 PM", "place": "Pine Picnic Area", "note": "Cheese sandwiches and lemonade in the shade."}
+  ]},
+  {"id": "rain", "title": "A rainy day in the city", "date": "2026-06-13", "moments": [
+    {"time": "10:00 AM", "place": "Paper Moon Books", "note": "Rain all morning. Bought a used atlas for $8."},
+    {"time": "12:15 PM", "place": "Noodle Corner", "note": "Spicy ramen with an extra egg."},
+    {"time": "3:00 PM", "place": "City Museum", "note": "Saw the clock exhibit. My favorite was a water clock."},
+    {"time": "5:30 PM", "place": "Home", "note": "The cat, Pixel, slept on the windowsill until dinner."}
+  ]},
+  {"id": "bike", "title": "The long bike ride", "date": "2026-07-11", "moments": [
+    {"time": "6:45 AM", "place": "River Trail", "note": "Started the ride with Priya. Cool and foggy."},
+    {"time": "8:20 AM", "place": "River Trail, mile 14", "note": "Flat tire. Fixed it in 20 minutes with Priya's pump."},
+    {"time": "10:05 AM", "place": "Stone Bridge Cafe", "note": "Two coffees and a cinnamon roll to share."},
+    {"time": "12:40 PM", "place": "River Trail, mile 32", "note": "Finished 32 miles, my longest ride so far."}
+  ]},
+  {"id": "cabin", "title": "Snow at the cabin", "date": "2026-12-05", "moments": [
+    {"time": "11:30 AM", "place": "Cedar Ridge Cabin", "note": "Arrived after the first snow. The road was icy, so we drove slowly."},
+    {"time": "2:15 PM", "place": "Cedar Ridge Cabin", "note": "Built a snowman with a carrot nose and Leo's green scarf."},
+    {"time": "4:40 PM", "place": "Frozen Creek", "note": "Short walk. Saw fox tracks but no fox."},
+    {"time": "8:00 PM", "place": "Cedar Ridge Cabin", "note": "Vegetable soup by the fire. Leo won two card games."}
+  ]}
+]

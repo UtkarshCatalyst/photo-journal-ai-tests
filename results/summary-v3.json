@@ -1,0 +1,774 @@
+{
+ "suite": "summary",
+ "version": "summary-v3",
+ "rows": [
+  {
+   "case": "coast-formal",
+   "try": 1,
+   "passed": false,
+   "output": "Ms. [Name], on May 9, 2026, you embarked on a day filled with natural wonders and leisure activities, beginning with the discovery of marine life at Kelp Point and culminating in a scenic sunset view from the Old Harbor Lighthouse. The day was punctuated by enjoyable moments spent with family, including a delightful lunch of fish tacos at the Dockside Shack, where you were treated to an exceptional mango salsa.",
+   "marks": {
+    "length": {
+     "passed": false,
+     "why": "Too long: 3 sentences, the limit is 2. Contains formatting marks or an unfilled blank."
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"Ms. [Name], on May 9, 2026, you embarked on a day filled with natural wonders and leisure activities, beginning with the discovery of marine life at Kelp Point and culminating in a scenic sunset view from the Old Harbor Lighthouse.\", \"The day was punctuated by enjoyable moments spent with family, including a delightful lunch of fish tacos at the Dockside Shack, where you were treated to an exceptional mango salsa.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": false,
+     "why": "Asked for formal, got casual."
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "coast-formal",
+   "try": 2,
+   "passed": false,
+   "output": "On May 9, 2026, the day commenced with a visit to Kelp Point, where the individual discovered two orange sea stars and a hermit crab during low tide, followed by an afternoon of relaxation and indulgence at the Dockside Shack. The day culminated with a memorable ascent to the top of the Old Harbor Lighthouse, offering a breathtaking sunset view.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"followed by an afternoon of relaxation and indulgence at the Dockside Shack\", \"The day culminated with a memorable ascent to the top of the Old Harbor Lighthouse, offering a breathtaking sunset view.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "coast-casual",
+   "try": 1,
+   "passed": false,
+   "output": "\"Dahlias to dunes, my day was a beachy bliss. Biscuit and Olive chased waves, while I sipped mango salsa with Maya. I climbed the Old Harbor Lighthouse for a sunset view, feeling the ocean's calm. Two orange sea stars and a hermit crab made my day complete.\"",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"Dahlias to dunes, my day was a beachy bliss.\", \"Biscuit and Olive chased waves, while I sipped mango salsa with Maya.\", \"I climbed the Old Harbor Lighthouse for a sunset view, feeling the ocean's calm.\", \"Two orange sea stars and a hermit crab made my day complete.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": false,
+     "why": "Not fit to show to a user."
+    }
+   }
+  },
+  {
+   "case": "coast-casual",
+   "try": 2,
+   "passed": false,
+   "output": "\"Low tide at Kelp Point brought a surprise discovery: two orange sea stars and a hermit crab. Afterward, dogs Biscuit and Olive chased waves on the beach. A delicious lunch of fish tacos with mango salsa followed, and sunset-hunting at the Old Harbor Lighthouse made for a perfect day.\"",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"A delicious lunch of fish tacos with mango salsa followed, and sunset-hunting at the Old Harbor Lighthouse made for a perfect day.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": false,
+     "why": "Asked for casual, got formal."
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "coast-lunch",
+   "try": 1,
+   "passed": false,
+   "output": "As I sat outside the Dockside Shack, I savored the flavors of a perfectly grilled fish taco, accompanied by a side of mango salsa that danced on my taste buds.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"I savored the flavors of a perfectly grilled fish taco.\", \"I was accompanied by a side of mango salsa.\", \"The mango salsa danced on my taste buds.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "coast-lunch",
+   "try": 2,
+   "passed": false,
+   "output": "We shared a casual, delicious lunch of fish tacos with a side of mango salsa at the Dockside Shack, the perfect fuel for our beach adventures.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"the perfect fuel for our beach adventures\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "market-formal",
+   "try": 1,
+   "passed": false,
+   "output": "Mrs. [Name] recorded the events of May 16, 2026. The day commenced at the Elm Street Market, where she acquired strawberries, basil, and clover honey. She later baked strawberry cupcakes, with the second batch proving successful. A pleasant afternoon was spent sharing baked goods with neighbor Theo.",
+   "marks": {
+    "length": {
+     "passed": false,
+     "why": "Contains formatting marks or an unfilled blank."
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"Mrs. [Name] recorded the events of May 16, 2026.\", \"A pleasant afternoon was spent sharing baked goods with neighbor Theo.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "market-formal",
+   "try": 2,
+   "passed": false,
+   "output": "On May 16, 2026, the day commenced with a visit to the Elm Street Market, where fresh strawberries, basil, and clover honey were procured. A morning serenade by a street musician followed, prior to a baking session that yielded two successful strawberry cupcake batches. Six were later delivered to a neighbor.",
+   "marks": {
+    "length": {
+     "passed": false,
+     "why": "Too long: 51 words, the limit is 50."
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"A morning serenade by a street musician followed, prior to a baking session that yielded two successful strawberry cupcake batches.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": false,
+     "why": "Not fit to show to a user."
+    }
+   }
+  },
+  {
+   "case": "market-casual",
+   "try": 1,
+   "passed": false,
+   "output": "\"Hey, guess what I did today? I spent the morning scoring some amazing ingredients at the Elm Street Market, including the freshest strawberries and some sweet clover honey. I even baked some strawberry cupcakes, with a little mishap to boot, but the second batch turned out perfect!\"",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": false,
+     "why": "Missed: the first batch of cupcakes burned"
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "market-casual",
+   "try": 2,
+   "passed": false,
+   "output": "Hey, guess what I did today? I spent the morning scoring some fresh strawberries and basil at Elm Street Market, and then I even got to enjoy some sweet strawberry cupcakes - okay, so the first batch was a little burnt, but the second batch was on point! I ended the day dropping off some goodies to my neighbor Theo, totally a highlight of my day.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"I even got to enjoy some sweet strawberry cupcakes\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "lake-formal",
+   "try": 1,
+   "passed": false,
+   "output": "A tranquil morning of kayaking at Mirror Lake with brother Sam was marked by the sighting of a heron and its ducklings, followed by a memorable, albeit frustrating, incident involving a lost pair of sunglasses. The day concluded with a refreshing picnic lunch in the shaded Pine Picnic Area.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"followed by a memorable, albeit frustrating, incident involving a lost pair of sunglasses\", \"The day concluded with a refreshing picnic lunch in the shaded Pine Picnic Area.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "lake-formal",
+   "try": 2,
+   "passed": false,
+   "output": "On June 6, 2026, the day commenced with a leisurely kayaking excursion to Mirror Lake, where a serene encounter with a heron and ducklings was followed by a moment of misfortune, as a lost pair of sunglasses were abandoned in the water. The afternoon was marked by a peaceful picnic amidst the pine trees, where a delightful repast of cheese sandwiches and lemonade was savored in the shade.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"On June 6, 2026, the day commenced with a leisurely kayaking excursion to Mirror Lake\", \"where a serene encounter with a heron and ducklings was followed by a moment of misfortune, as a lost pair of sunglasses were abandoned in the water\", \"The afternoon was marked by a peaceful picnic amidst the pine trees\", \"where a delightful repast of cheese sandwiches and lemonade was savored in the shade\""
+    },
+    "points": {
+     "passed": false,
+     "why": "Missed: Sam lost his sunglasses"
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "lake-animals",
+   "try": 1,
+   "passed": true,
+   "output": "Our serendipitous encounter with the heron and its three ducklings, waddling along the lake's edge with a sense of gentle curiosity, remains a serene memory from our morning paddle.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "lake-animals",
+   "try": 2,
+   "passed": false,
+   "output": "We encountered a majestic heron and its adorable three ducklings, whose curious quacks filled the crisp morning air.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"We encountered a majestic heron and its adorable three ducklings, whose curious quacks filled the crisp morning air.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "rain-casual",
+   "try": 1,
+   "passed": false,
+   "output": "Rainy mornings led to a cozy day. I spent the morning browsing at Paper Moon Books, scored a vintage atlas. Lunch at Noodle Corner fueled up for a visit to the City Museum, where a mesmerizing water clock captivated me. Evening tranquility brought Pixel's contented snooze by the window.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"Rainy mornings led to a cozy day.\", \"I spent the morning browsing at Paper Moon Books, scored a vintage atlas.\", \"Lunch at Noodle Corner fueled up for a visit to the City Museum.\", \"where a mesmerizing water clock captivated me.\", \"Evening tranquility brought Pixel's contented snooze by the window.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "rain-casual",
+   "try": 2,
+   "passed": false,
+   "output": "A soggy morning gave way to a satisfying day. I splurged on a vintage atlas and slurped spicy ramen, then spent a cozy afternoon at the City Museum, mesmerized by the water clock. Afterward, I returned home to Pixel's afternoon snooze, feeling grateful for a day of simple joys.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"A soggy morning gave way to a satisfying day.\", \"I splurged on a vintage atlas\", \"I slurped spicy ramen\", \"I spent a cozy afternoon at the City Museum\", \"I was mesmerized by the water clock\", \"I felt grateful for a day of simple joys\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "rain-formal",
+   "try": 1,
+   "passed": false,
+   "output": "Here is a formal summary of your afternoon:\n\nOn June 13, 2026, from 12:15 PM to 5:30 PM, the afternoon was spent engaging in various leisure activities, including a visit to Noodle Corner for a spicy ramen lunch and a stop at the City Museum to view the clock exhibit, which featured a notable water clock. The afternoon concluded with a quiet moment at home, where the individual was joined by their feline companion, Pixel, who slept on the windowsill.",
+   "marks": {
+    "length": {
+     "passed": false,
+     "why": "Too long: 3 sentences, the limit is 2. Starts by talking about itself."
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"On June 13, 2026, from 12:15 PM to 5:30 PM, the afternoon was spent engaging in various leisure activities, including a visit to Noodle Corner for a spicy ramen lunch and a stop at the City Museum to view the clock exhibit, which featured a notable water clock. The afternoon concluded with a quiet moment at home, where the individual was joined by their feline companion, Pixel, who slept on the windowsill.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "rain-formal",
+   "try": 2,
+   "passed": false,
+   "output": "On June 13, 2026, the afternoon was marked by a series of leisurely engagements, including a visit to Noodle Corner for a spicy ramen lunch and a stop at the City Museum to marvel at the water clock exhibit. Following these activities, the individual returned home, where their feline companion, Pixel, was found snoozing on the windowsill at 5:30 PM.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"On June 13, 2026, the afternoon was marked by a series of leisurely engagements\", \"Following these activities, the individual returned home\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "bike-formal",
+   "try": 1,
+   "passed": false,
+   "output": "I accompanied Priya on a 32-mile bike ride along the River Trail. We encountered a flat tire, which was promptly repaired in 20 minutes. Following a brief respite, we continued, culminating in a satisfying conclusion at the Stone Bridge Cafe. This marked Priya's longest ride to date.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"Following a brief respite, we continued, culminating in a satisfying conclusion at the Stone Bridge Cafe.\", \"This marked Priya's longest ride to date.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "bike-formal",
+   "try": 2,
+   "passed": false,
+   "output": "On July 11, 2026, a 32-mile ride was completed on the River Trail. The morning commenced with a cool and foggy ride with Priya, followed by a flat tire, which was promptly repaired in 20 minutes. A nourishing break was taken at Stone Bridge Cafe before concluding the journey.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"On July 11, 2026, a 32-mile ride was completed on the River Trail.\", \"A nourishing break was taken at Stone Bridge Cafe before concluding the journey.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "bike-casual",
+   "try": 1,
+   "passed": false,
+   "output": "\"Dude, I just crushed a 32-mile ride on the River Trail with Priya - we started in the dark, rode through a foggy morning, and even fixed a flat tire on the fly. It was a sick feeling crossing that finish line and knowing I'd just set a new personal best.\"",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"we started in the dark\", \"It was a sick feeling crossing that finish line\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "bike-casual",
+   "try": 2,
+   "passed": false,
+   "output": "\"Hey, I just got back from an epic ride with Priya on the River Trail, where we tackled a flat tire and still managed to crush 32 miles - talk about making the most of a morning out! We fueled up on coffee and cinnamon rolls at the Stone Bridge Cafe afterwards, and it was the perfect way to cap off an amazing ride.\"",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"I just got back from an epic ride with Priya on the River Trail\", \"talk about making the most of a morning out\", \"it was the perfect way to cap off an amazing ride\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "cabin-casual",
+   "try": 1,
+   "passed": false,
+   "output": "Our 2026 winter wonderland day unfolded slowly, with icy roads and snowy scenery. We built a goofy snowman, spotted fox tracks, and snuggled up by the fire with veggie soup. Leo's card game wins capped off a cozy afternoon in our cozy Cedar Ridge cabin retreat.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"We built a goofy snowman, spotted fox tracks, and snuggled up by the fire with veggie soup.\", \"Leo's card game wins capped off a cozy afternoon in our cozy Cedar Ridge cabin retreat.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "cabin-casual",
+   "try": 2,
+   "passed": false,
+   "output": "\"Winter wonderland vibes! We arrived at Cedar Ridge Cabin after a chilly drive. Built a goofy snowman, took a short stroll, and spotted fox tracks. Warm up with soup by the fire and Leo raked in the card game wins. A peaceful winter day with loved ones.\"",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"Built a goofy snowman.\", \"Leo raked in the card game wins\", \"A peaceful winter day with loved ones.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  }
+ ]
+}

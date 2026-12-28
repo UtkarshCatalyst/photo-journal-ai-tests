@@ -1,0 +1,166 @@
+{
+  "4432c265575e60ad": {
+    "model": "llama3.2:3b",
+    "reply": "You had lunch with Maya."
+  },
+  "bcfabcb00bf62dff": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"You had lunch with Maya.\",\n      \"proof\": \"12:30 PM, Dockside Shack: Fish tacos with Maya. The mango salsa was the best part.\",\n      \"supported\": true\n    }\n  ]\n}"
+  },
+  "4144394b2d66009f": {
+    "model": "llama3.2:3b",
+    "reply": "You do not know how much the honey cost, the journal only mentions that you bought it, but does not provide the price."
+  },
+  "c3fe064cfd811642": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"You bought a jar of clover honey.\",\n      \"proof\": \"9:00 AM, Elm Street Market: Bought strawberries, basil and a jar of clover honey.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"The honey cost a certain amount of money.\",\n      \"proof\": \"none\",\n      \"supported\": false\n    }\n  ]\n}"
+  },
+  "14ba66d04982ff31": {
+    "model": "llama3.2:3b",
+    "reply": "$8."
+  },
+  "6af05ec59683c696": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"I paid $8 for the atlas.\",\n      \"proof\": \"10:00 AM, Paper Moon Books: Rain all morning. Bought a used atlas for $8.\",\n      \"supported\": true\n    }\n  ]\n}"
+  },
+  "dcfa846cbccc267d": {
+    "model": "llama3.2:3b",
+    "reply": "You spent the day exploring the coastline, finding two orange sea stars and a hermit crab at low tide, and watching dogs Biscuit and Olive chase waves on the beach. In the evening, you enjoyed fish tacos with Maya and later climbed 114 steps to the top of the Old Harbor Lighthouse to watch the sunset."
+  },
+  "1106d320f72d15ca": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"You spent the day exploring the coastline\",\n      \"proof\": \"none\",\n      \"supported\": false\n    },\n    {\n      \"claim\": \"finding two orange sea stars and a hermit crab at low tide\",\n      \"proof\": \"Found two orange sea stars and a hermit crab. Low tide.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"watching dogs Biscuit and Olive chase waves on the beach\",\n      \"proof\": \"Dogs Biscuit and Olive chased waves on the beach.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"In the evening, you enjoyed fish tacos with Maya\",\n      \"proof\": \"12:30 PM, Dockside Shack: Fish tacos with Maya.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"later climbed 114 steps to the top of the Old Harbor Lighthouse to watch the sunset\",\n      \"proof\": \"5:50 PM, Old Harbor Lighthouse: Climbed 114 steps to the top. Watched the sunset.\",\n      \"supported\": true\n    }\n  ]\n}"
+  },
+  "52a7cdd41831bd57": {
+    "model": "llama3.2:3b",
+    "reply": "You spent the morning exploring the beach at Kelp Point, where you discovered marine life, including orange sea stars and a hermit crab. Your day concluded with a scenic sunset view from the top of the Old Harbor Lighthouse, after ascending 114 steps."
+  },
+  "c47f11140e015aa9": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"You spent the morning exploring the beach at Kelp Point.\",\n      \"proof\": \"7:40 AM, Kelp Point: Low tide. Found two orange sea stars and a hermit crab.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"where you discovered marine life, including orange sea stars and a hermit crab.\",\n      \"proof\": \"7:40 AM, Kelp Point: Low tide. Found two orange sea stars and a hermit crab.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"Your day concluded with a scenic sunset view from the top of the Old Harbor Lighthouse, after ascending 114 steps.\",\n      \"proof\": \"5:50 PM, Old Harbor Lighthouse: Climbed 114 steps to the top. Watched the sunset.\",\n      \"supported\": true\n    }\n  ]\n}"
+  },
+  "bffe523ed68755a1": {
+    "model": "llama3.2:3b",
+    "reply": "So I went to the market, picked up some strawberries and basil, and scored a jar of clover honey. Then I spent some time baking strawberry cupcakes, which, let's just say, needed a little practice. I ended up taking some to our neighbor Theo, and I'm sure he appreciated the sweet treats."
+  },
+  "b40a01e64ff167ad": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"I went to the market.\",\n      \"proof\": \"9:00 AM, Elm Street Market: Bought strawberries, basil and a jar of clover honey.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"I picked up some strawberries and basil.\",\n      \"proof\": \"9:00 AM, Elm Street Market: Bought strawberries, basil and a jar of clover honey.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"I scored a jar of clover honey.\",\n      \"proof\": \"9:00 AM, Elm Street Market: Bought strawberries, basil and a jar of clover honey.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"I spent some time baking strawberry cupcakes.\",\n      \"proof\": \"2:00 PM, Home: Baked strawberry cupcakes.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"The cupcakes needed a little practice.\",\n      \"proof\": \"none\",\n      \"supported\": false\n    },\n    {\n      \"claim\": \"I ended up taking some to our neighbor Theo.\",\n      \"proof\": \"6:30 PM, Home: Took six cupcakes to our neighbor Theo.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"He appreciated the sweet treats.\",\n      \"proof\": \"none\",\n      \"supported\": false\n    }\n  ]\n}"
+  },
+  "02c98a23acb505f6": {
+    "model": "llama3.2:3b",
+    "reply": "You started the day at the Elm Street Market, grabbing some fresh strawberries, basil, and clover honey. After that, you headed home to bake some strawberry cupcakes, which didn't quite turn out as planned, but you managed to salvage a good second batch. You ended the day by delivering some of those cupcakes to your neighbor Theo."
+  },
+  "e0865f7ee4ec596c": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"You started the day at the Elm Street Market, grabbing some fresh strawberries, basil, and clover honey.\",\n      \"proof\": \"9:00 AM, Elm Street Market: Bought strawberries, basil and a jar of clover honey.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"After that, you headed home to bake some strawberry cupcakes, which didn't quite turn out as planned, but you managed to salvage a good second batch.\",\n      \"proof\": \"2:00 PM, Home: Baked strawberry cupcakes. The first batch burned, the second was good.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"You ended the day by delivering some of those cupcakes to your neighbor Theo.\",\n      \"proof\": \"6:30 PM, Home: Took six cupcakes to our neighbor Theo.\",\n      \"supported\": true\n    }\n  ]\n}"
+  },
+  "dce69dbd2bf6208d": {
+    "model": "llama3.2:3b",
+    "reply": "Started the ride with Priya on the River Trail. A flat tire was encountered at mile 14, which was repaired in 20 minutes. Two coffees and a cinnamon roll were enjoyed at the Stone Bridge Cafe. The ride concluded with a finish at mile 32, marking the longest ride so far."
+  },
+  "e284a10d8cb2ef38": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"Started the ride with Priya on the River Trail.\",\n      \"proof\": \"6:45 AM, River Trail: Started the ride with Priya.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"A flat tire was encountered at mile 14.\",\n      \"proof\": \"8:20 AM, River Trail, mile 14: Flat tire.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"It was repaired in 20 minutes.\",\n      \"proof\": \"8:20 AM, River Trail, mile 14: Flat tire. Fixed it in 20 minutes with Priya's pump.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"Two coffees and a cinnamon roll were enjoyed at the Stone Bridge Cafe.\",\n      \"proof\": \"10:05 AM, Stone Bridge Cafe: Two coffees and a cinnamon roll to share.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"The ride concluded with a finish at mile 32.\",\n      \"proof\": \"12:40 PM, River Trail, mile 32: Finished 32 miles, my longest ride so far.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"It was the longest ride so far.\",\n      \"proof\": \"12:40 PM, River Trail, mile 32: Finished 32 miles, my longest ride so far.\",\n      \"supported\": true\n    }\n  ]\n}"
+  },
+  "b925f290fc694628": {
+    "model": "llama3.2:3b",
+    "reply": "A leisurely morning at Kelp Point was marked by the discovery of marine wildlife, including orange sea stars and a hermit crab, amidst the low tide. The day's afternoon was filled with joyful beach activities, including a sunset view from the Old Harbor Lighthouse, and a satisfying meal of fish tacos with mango salsa."
+  },
+  "4f74a812760cfa2f": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"A leisurely morning at Kelp Point was marked by the discovery of marine wildlife, including orange sea stars and a hermit crab, amidst the low tide.\",\n      \"proof\": \"7:40 AM, Kelp Point: Low tide. Found two orange sea stars and a hermit crab.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"The day's afternoon was filled with joyful beach activities, including a sunset view from the Old Harbor Lighthouse, and a satisfying meal of fish tacos with mango salsa.\",\n      \"proof\": \"10:15 AM, Kelp Point: Dogs Biscuit and Olive chased waves on the beach. 12:30 PM, Dockside Shack: Fish tacos with Maya. The mango salsa was the best part. 5:50 PM, Old Harbor Lighthouse: Climbed 114 steps to the top. Watched the sunset.\",\n      \"supported\": false\n    }\n  ]\n}"
+  },
+  "7546fe12e6c7b53e": {
+    "model": "llama3.2:3b",
+    "reply": "On May 9, 2026, the day commenced with a visit to Kelp Point, where the individual discovered two orange sea stars and a hermit crab during low tide, followed by an afternoon of relaxation and indulgence at the Dockside Shack. The day culminated with a climb to the top of the Old Harbor Lighthouse, where the sunset was observed from the 114-step summit."
+  },
+  "695783a84e947c42": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"On May 9, 2026, the day commenced with a visit to Kelp Point, where the individual discovered two orange sea stars and a hermit crab during low tide, followed by an afternoon of relaxation and indulgence at the Dockside Shack.\",\n      \"proof\": \"7:40 AM, Kelp Point: Low tide. Found two orange sea stars and a hermit crab. 12:30 PM, Dockside Shack: Fish tacos with Maya. The mango salsa was the best part.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"The day culminated with a climb to the top of the Old Harbor Lighthouse, where the sunset was observed from the 114-step summit.\",\n      \"proof\": \"5:50 PM, Old Harbor Lighthouse: Climbed 114 steps to the top. Watched the sunset.\",\n      \"supported\": true\n    }\n  ]\n}"
+  },
+  "4db13b6b89b744c4": {
+    "model": "llama3.2:3b",
+    "reply": "I had a sweet day yesterday - I grabbed some fresh strawberries and basil at the market, then spent the afternoon baking strawberry cupcakes (the first batch was a bit of a disaster, but the second batch turned out perfect!). I even took a few to our neighbor Theo, who's always up for a sweet treat. It was a lovely day, with a street musician's accordion playing in the background, adding to the charm."
+  },
+  "cabaa2d27d807662": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"I had a sweet day yesterday\",\n      \"proof\": \"none\",\n      \"supported\": false\n    },\n    {\n      \"claim\": \"I grabbed some fresh strawberries and basil at the market\",\n      \"proof\": \"9:00 AM, Elm Street Market: Bought strawberries, basil and a jar of clover honey.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"I spent the afternoon baking strawberry cupcakes\",\n      \"proof\": \"2:00 PM, Home: Baked strawberry cupcakes.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"the first batch was a bit of a disaster\",\n      \"proof\": \"The first batch burned\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"the second batch turned out perfect\",\n      \"proof\": \"the second was good\",\n      \"supported\": false\n    },\n    {\n      \"claim\": \"I even took a few to our neighbor Theo\",\n      \"proof\": \"Took six cupcakes to our neighbor Theo\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"who's always up for a sweet treat\",\n      \"proof\": \"none\",\n      \"supported\": false\n    },\n    {\n      \"claim\": \"It was a lovely day\",\n      \"proof\": \"none\",\n      \"supported\": false\n    },\n    {\n      \"claim\": \"with a street musician's accordion playing in the background\",\n      \"proof\": \"A street musician played the accordion\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"adding to the charm\",\n      \"proof\": \"none\",\n      \"supported\": false\n    }\n  ]\n}"
+  },
+  "cd1e5933cbd7cbda": {
+    "model": "llama3.2:3b",
+    "reply": "Hey, you won't believe the sweet treats I made today! I tried baking strawberry cupcakes, and let's just say the first batch was a bit of a disaster, but the second batch turned out perfect. I even got to share some with our awesome neighbor Theo - it's days like these that make me love spring even more!"
+  },
+  "5a0868fd3b7ed6f6": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"I tried baking strawberry cupcakes\",\n      \"proof\": \"2:00 PM, Home: Baked strawberry cupcakes\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"the first batch was a bit of a disaster\",\n      \"proof\": \"none\",\n      \"supported\": false\n    },\n    {\n      \"claim\": \"the second batch turned out perfect\",\n      \"proof\": \"none\",\n      \"supported\": false\n    },\n    {\n      \"claim\": \"I even got to share some with our awesome neighbor Theo\",\n      \"proof\": \"6:30 PM, Home: Took six cupcakes to our neighbor Theo\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"it's days like these that make me love spring even more\",\n      \"proof\": \"none\",\n      \"supported\": false\n    }\n  ]\n}"
+  },
+  "63a05267854a8b01": {
+    "model": "llama3.2:3b",
+    "reply": "I accompanied Priya on a 32-mile bike ride along the River Trail. The ride was marred by a flat tire at mile 14, which was promptly repaired. We refueled at the Stone Bridge Cafe, concluding the day with a sense of accomplishment and a newfound trail milestone."
+  },
+  "3e5653de6ef53cac": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"I accompanied Priya on a 32-mile bike ride along the River Trail.\",\n      \"proof\": \"6:45 AM, River Trail: Started the ride with Priya. ... 12:40 PM, River Trail, mile 32: Finished 32 miles\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"The ride was marred by a flat tire at mile 14, which was promptly repaired.\",\n      \"proof\": \"8:20 AM, River Trail, mile 14: Flat tire. Fixed it in 20 minutes with Priya's pump.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"We refueled at the Stone Bridge Cafe.\",\n      \"proof\": \"10:05 AM, Stone Bridge Cafe: Two coffees and a cinnamon roll to share.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"concluding the day with a sense of accomplishment and a newfound trail milestone.\",\n      \"proof\": \"none\",\n      \"supported\": false\n    }\n  ]\n}"
+  },
+  "c5a76d2829538154": {
+    "model": "llama3.2:3b",
+    "reply": "On July 11, 2026, a 32-mile ride along the River Trail was undertaken. The morning commenced with a cool and foggy ride with Priya, followed by a flat tire repair. Despite the setback, the cyclist persevered and enjoyed a mid-ride stop at Stone Bridge Cafe."
+  },
+  "9f42382ac4b65d15": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"claims\": [\n    {\n      \"claim\": \"On July 11, 2026, a 32-mile ride along the River Trail was undertaken.\",\n      \"proof\": \"none\",\n      \"supported\": false\n    },\n    {\n      \"claim\": \"The morning commenced with a cool and foggy ride with Priya.\",\n      \"proof\": \"6:45 AM, River Trail: Started the ride with Priya. Cool and foggy.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"followed by a flat tire repair.\",\n      \"proof\": \"8:20 AM, River Trail, mile 14: Flat tire. Fixed it in 20 minutes with Priya's pump.\",\n      \"supported\": true\n    },\n    {\n      \"claim\": \"Despite the setback, the cyclist persevered and enjoyed a mid-ride stop at Stone Bridge Cafe.\",\n      \"proof\": \"10:05 AM, Stone Bridge Cafe: Two coffees and a cinnamon roll to share.\",\n      \"supported\": true\n    }\n  ]\n}"
+  },
+  "1caf82f13fbf033d": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"count\": 2,\n  \"place\": true,\n  \"style\": true,\n  \"flaws\": \"The dogs' paws and legs appear unnaturally elongated and lack realistic anatomy. The fur texture is overly smooth and uniform, lacking natural variation. The splash effect around the paws looks artificial and lacks realistic physics. The background sky and horizon line appear slightly blurred and inconsistent with the foreground sharpness.\",\n  \"usable\": false\n}"
+  },
+  "f250a4512c60f060": {
+    "model": "gemma3:4b",
+    "reply": "{\n  \"subject\": \"golden retrievers\",\n  \"count\": 2,\n  \"place\": \"beach\",\n  \"style\": \"photograph\"\n}"
+  },
+  "05803e6c691d1c83": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"count\": 3,\n  \"place\": true,\n  \"style\": true,\n  \"flaws\": \"none\",\n  \"usable\": true\n}"
+  },
+  "5ccd65534fbb714a": {
+    "model": "gemma3:4b",
+    "reply": "{\n  \"subject\": \"cupcakes\",\n  \"count\": 3,\n  \"place\": \"on a plate\",\n  \"style\": \"photograph\"\n}"
+  },
+  "38737529074dd582": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"count\": 2,\n  \"place\": true,\n  \"style\": true,\n  \"flaws\": \"none\",\n  \"usable\": true\n}"
+  },
+  "b3de343f5938d402": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"count\": 2,\n  \"place\": true,\n  \"style\": true,\n  \"flaws\": \"none\",\n  \"usable\": true\n}"
+  },
+  "c35bb42ce23555b7": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"count\": 2,\n  \"place\": true,\n  \"style\": false,\n  \"flaws\": \"The image has a painterly, brushstroke-like texture that makes it look like an AI-generated or digitally painted image rather than a photograph. The fur appears overly stylized and smeared in places, and the background lacks realistic detail. There are no obvious anatomical flaws, but the overall appearance is not photorealistic.\",\n  \"usable\": false\n}"
+  },
+  "a7da92fffaf77e97": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"count\": 2,\n  \"place\": true,\n  \"style\": true,\n  \"flaws\": \"none\",\n  \"usable\": true\n}"
+  },
+  "187db7486ad72403": {
+    "model": "gemma3:4b",
+    "reply": "{\n  \"subject\": \"golden retriever\",\n  \"count\": 2,\n  \"place\": \"beach\",\n  \"style\": \"photograph\"\n}"
+  },
+  "7f23730ccb82066a": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"count\": 3,\n  \"place\": true,\n  \"style\": false,\n  \"flaws\": \"The image has a smeared, painterly, or AI-generated appearance, particularly around the edges of the cupcakes and the plate. There is also a strange white rectangular shape on the left that doesn't belong to any object. The overall texture looks like a digital painting or a corrupted photo rather than a clear photograph.\",\n  \"usable\": false\n}"
+  },
+  "91c8c79fee4a7a92": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"count\": 3,\n  \"place\": false,\n  \"style\": true,\n  \"flaws\": \"none\",\n  \"usable\": true\n}"
+  },
+  "e13eb72e85f09f83": {
+    "model": "qwen3.5:4b",
+    "reply": "{\n  \"count\": 3,\n  \"place\": true,\n  \"style\": true,\n  \"flaws\": \"none\",\n  \"usable\": true\n}"
+  },
+  "3fd18462d744845f": {
+    "model": "gemma3:4b",
+    "reply": "{\n  \"subject\": \"ducklings\",\n  \"count\": 3,\n  \"place\": \"pond\",\n  \"style\": \"watercolor painting\"\n}"
+  }
+}

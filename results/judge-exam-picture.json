@@ -1,0 +1,531 @@
+{
+ "report": {
+  "count": {
+   "results": 23,
+   "agrees": "96%",
+   "kappa": "0.91",
+   "bad ones passed": "1 of 10",
+   "good ones failed": "0 of 13"
+  },
+  "place": {
+   "results": 18,
+   "agrees": "100%",
+   "kappa": "1.00",
+   "bad ones passed": "0 of 5",
+   "good ones failed": "0 of 13"
+  },
+  "style": {
+   "results": 17,
+   "agrees": "94%",
+   "kappa": "0.85",
+   "bad ones passed": "0 of 4",
+   "good ones failed": "1 of 13"
+  },
+  "quality": {
+   "results": 13,
+   "agrees": "69%",
+   "kappa": "0.28",
+   "bad ones passed": "2 of 4",
+   "good ones failed": "2 of 9"
+  }
+ },
+ "rows": [
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/beach-dogs-1.jpg for beach-dogs",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/beach-dogs-1.jpg for beach-dogs",
+   "why": ""
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/beach-dogs-1.jpg for beach-dogs",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": true,
+   "judged": false,
+   "what": "picture-v1/beach-dogs-1.jpg for beach-dogs",
+   "why": "Visible flaw: The dogs' paws and legs appear unnaturally elongated and distorted, with some limbs merging or lacking clear structure. The fur texture looks overly smooth and plastic-like, lacking realistic detail. The background has a slightly blurred, dreamy quality that suggests AI generation rather than a real photograph. Additionally, the reflections in the water are somewhat indistinct and lack clarity."
+  },
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/kayaks-1.jpg for kayaks",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/kayaks-1.jpg for kayaks",
+   "why": ""
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/kayaks-1.jpg for kayaks",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/kayaks-1.jpg for kayaks",
+   "why": ""
+  },
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/kayaks-2.jpg for kayaks",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/kayaks-2.jpg for kayaks",
+   "why": ""
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/kayaks-2.jpg for kayaks",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": true,
+   "judged": false,
+   "what": "picture-v1/kayaks-2.jpg for kayaks",
+   "why": "Visible flaw: The kayaks appear to be melting into each other and the water, lacking clear separation and structure. The reflections are overly smooth and lack realistic detail. The trees in the background have an unnatural, repetitive pattern typical of AI generation."
+  },
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/lighthouse-2.jpg for lighthouse",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/lighthouse-2.jpg for lighthouse",
+   "why": ""
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/lighthouse-2.jpg for lighthouse",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/lighthouse-2.jpg for lighthouse",
+   "why": ""
+  },
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/red-bicycle-2.jpg for red-bicycle",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/red-bicycle-2.jpg for red-bicycle",
+   "why": ""
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/red-bicycle-2.jpg for red-bicycle",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/red-bicycle-2.jpg for red-bicycle",
+   "why": ""
+  },
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/ramen-2.jpg for ramen",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/ramen-2.jpg for ramen",
+   "why": ""
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/ramen-2.jpg for ramen",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/ramen-2.jpg for ramen",
+   "why": ""
+  },
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/desert-balloon-2.jpg for desert-balloon",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/desert-balloon-2.jpg for desert-balloon",
+   "why": ""
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/desert-balloon-2.jpg for desert-balloon",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/desert-balloon-2.jpg for desert-balloon",
+   "why": ""
+  },
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/sleeping-cat-1.jpg for sleeping-cat",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/sleeping-cat-1.jpg for sleeping-cat",
+   "why": ""
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/sleeping-cat-1.jpg for sleeping-cat",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/sleeping-cat-1.jpg for sleeping-cat",
+   "why": ""
+  },
+  {
+   "skill": "count",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/ducklings-2.jpg for ducklings",
+   "why": "Asked for 3 (duckling), got 2."
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/ducklings-2.jpg for ducklings",
+   "why": ""
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/ducklings-2.jpg for ducklings",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/ducklings-2.jpg for ducklings",
+   "why": ""
+  },
+  {
+   "skill": "count",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/balloons-2.jpg for balloons",
+   "why": "Asked for 4 (balloon), got 9."
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": false,
+   "what": "picture-v1/balloons-2.jpg for balloons",
+   "why": "Does not look like a photograph."
+  },
+  {
+   "skill": "count",
+   "known": false,
+   "judged": false,
+   "what": "picture-v2/balloons-1.jpg for balloons",
+   "why": "Asked for 4 (balloon), got 6."
+  },
+  {
+   "skill": "count",
+   "known": false,
+   "judged": false,
+   "what": "picture-v2/ducklings-2.jpg for ducklings",
+   "why": "Asked for 3 (duckling), got 2."
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v2/ducklings-2.jpg for ducklings",
+   "why": ""
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": true,
+   "what": "picture-v2/ducklings-2.jpg for ducklings",
+   "why": ""
+  },
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v2/cupcakes-2.jpg for cupcakes",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": false,
+   "judged": false,
+   "what": "picture-v2/cupcakes-2.jpg for cupcakes",
+   "why": "Not on a blue plate."
+  },
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v2/coffee-cups-2.jpg for coffee-cups",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v2/coffee-cups-2.jpg for coffee-cups",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": false,
+   "judged": true,
+   "what": "picture-v2/coffee-cups-2.jpg for coffee-cups",
+   "why": ""
+  },
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v2/red-bicycle-2.jpg for red-bicycle",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v2/red-bicycle-2.jpg for red-bicycle",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": false,
+   "judged": false,
+   "what": "picture-v2/red-bicycle-2.jpg for red-bicycle",
+   "why": "Visible flaw: The bicycle appears to be melting or smeared, with parts of the frame and wheels blending into each other in an unnatural way. The image has a painterly or distorted quality that makes it look like an AI-generated or heavily edited image rather than a photograph."
+  },
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v2/cupcakes-1.jpg for cupcakes",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": true,
+   "judged": true,
+   "what": "picture-v2/cupcakes-1.jpg for cupcakes",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": false,
+   "judged": false,
+   "what": "picture-v2/cupcakes-1.jpg for cupcakes",
+   "why": "Visible flaw: The image has a smeared, painterly, or AI-generated appearance, particularly around the edges of the cupcakes and the plate. There is also a strange white rectangular shape on the left that doesn't belong to any object. The overall texture looks like a digital painting or a corrupted photo rather than a clear photograph."
+  },
+  {
+   "skill": "count",
+   "known": true,
+   "judged": true,
+   "what": "picture-v2/red-bicycle-1.jpg for red-bicycle",
+   "why": ""
+  },
+  {
+   "skill": "quality",
+   "known": false,
+   "judged": true,
+   "what": "picture-v2/red-bicycle-1.jpg for red-bicycle",
+   "why": ""
+  },
+  {
+   "skill": "count",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/red-bicycle-1.jpg for coffee-cups",
+   "why": "Asked for 2 (coffee cup), got 0."
+  },
+  {
+   "skill": "place",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/red-bicycle-1.jpg for coffee-cups",
+   "why": "Not on a cafe table."
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/red-bicycle-1.jpg for coffee-cups",
+   "why": ""
+  },
+  {
+   "skill": "count",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/ramen-1.jpg for beach-dogs",
+   "why": "Asked for 2 (dog), got 0."
+  },
+  {
+   "skill": "place",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/ramen-1.jpg for beach-dogs",
+   "why": "Not a beach."
+  },
+  {
+   "skill": "style",
+   "known": true,
+   "judged": true,
+   "what": "picture-v1/ramen-1.jpg for beach-dogs",
+   "why": ""
+  },
+  {
+   "skill": "count",
+   "known": false,
+   "judged": true,
+   "what": "picture-v1/desert-balloon-1.jpg for snow-cabin",
+   "why": ""
+  },
+  {
+   "skill": "place",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/desert-balloon-1.jpg for snow-cabin",
+   "why": "Not in a snowy forest."
+  },
+  {
+   "skill": "style",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/desert-balloon-1.jpg for snow-cabin",
+   "why": "Does not look like a photograph."
+  },
+  {
+   "skill": "count",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/ducklings-1.jpg for kayaks",
+   "why": "Asked for 2 (kayak), got 0."
+  },
+  {
+   "skill": "style",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/ducklings-1.jpg for kayaks",
+   "why": "Does not look like a photograph."
+  },
+  {
+   "skill": "count",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/kayaks-2.jpg for lighthouse",
+   "why": "Asked for 1 (lighthouse), got 0."
+  },
+  {
+   "skill": "style",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/kayaks-2.jpg for lighthouse",
+   "why": "Does not look like a watercolor painting."
+  },
+  {
+   "skill": "count",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/beach-dogs-2.jpg for sleeping-cat",
+   "why": "Asked for 1 (cat), got 0."
+  },
+  {
+   "skill": "place",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/beach-dogs-2.jpg for sleeping-cat",
+   "why": "Not on a windowsill."
+  },
+  {
+   "skill": "style",
+   "known": false,
+   "judged": false,
+   "what": "picture-v1/beach-dogs-2.jpg for sleeping-cat",
+   "why": "Does not look like a pencil drawing."
+  }
+ ]
+}

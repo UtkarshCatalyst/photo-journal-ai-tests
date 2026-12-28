@@ -1,0 +1,28 @@
+{
+  "name": "photo-journal-ai-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small photo journal app with AI features, and the tests that decide if its answers, summaries and pictures are good enough",
+  "scripts": {
+    "start": "node app/server.js",
+    "start:live": "MODELS=live node app/server.js",
+    "test": "mocha test/unit test/e2e",
+    "test:unit": "mocha test/unit",
+    "test:component": "mocha test/component --timeout 600000",
+    "test:e2e": "mocha test/e2e",
+    "watch:e2e": "WATCH=1 mocha test/e2e --timeout 120000",
+    "exam": "node evals/exam.js",
+    "evaluate": "node evals/run.js",
+    "compare": "node evals/compare.js",
+    "duel": "node evals/duel.js",
+    "table": "node evals/table.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "jpeg-js": "^0.4.4",
+    "mocha": "^11.8.2",
+    "puppeteer": "^24.43.1"
+  }
+}

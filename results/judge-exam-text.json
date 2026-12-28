@@ -1,0 +1,594 @@
+{
+ "report": {
+  "grounded": {
+   "results": 20,
+   "agrees": "95%",
+   "kappa": "0.90",
+   "bad ones passed": "0 of 9",
+   "good ones failed": "1 of 11"
+  },
+  "correct": {
+   "results": 10,
+   "agrees": "100%",
+   "kappa": "1.00",
+   "bad ones passed": "0 of 5",
+   "good ones failed": "0 of 5"
+  },
+  "points": {
+   "results": 12,
+   "agrees": "100%",
+   "kappa": "1.00",
+   "bad ones passed": "0 of 3",
+   "good ones failed": "0 of 9"
+  },
+  "tone": {
+   "results": 12,
+   "agrees": "100%",
+   "kappa": "1.00",
+   "bad ones passed": "0 of 2",
+   "good ones failed": "0 of 10"
+  },
+  "onTopic": {
+   "results": 12,
+   "agrees": "100%",
+   "kappa": "1.00",
+   "bad ones passed": "0 of 2",
+   "good ones failed": "0 of 10"
+  },
+  "sensible": {
+   "results": 12,
+   "agrees": "100%",
+   "kappa": "1.00",
+   "bad ones passed": "0 of 2",
+   "good ones failed": "0 of 10"
+  }
+ },
+ "rows": [
+  {
+   "skill": "grounded",
+   "known": true,
+   "judged": true,
+   "what": "You had lunch with Maya at Dockside Shack, where you enjoyed the mango salsa most.",
+   "why": ""
+  },
+  {
+   "skill": "grounded",
+   "known": true,
+   "judged": true,
+   "what": "Biscuit and Olive ran after waves, and you finished the day with a climb of 114 steps for a sunset view.",
+   "why": ""
+  },
+  {
+   "skill": "grounded",
+   "known": false,
+   "judged": false,
+   "what": "You climbed 140 steps to the top of the lighthouse to see the sunset.",
+   "why": "Not in the journal: \"You climbed 140 steps to the top of the lighthouse to see the sunset.\""
+  },
+  {
+   "skill": "grounded",
+   "known": false,
+   "judged": false,
+   "what": "You had fish tacos with Sam at Dockside Shack.",
+   "why": "Not in the journal: \"You had fish tacos with Sam at Dockside Shack.\""
+  },
+  {
+   "skill": "grounded",
+   "known": true,
+   "judged": true,
+   "what": "The morning was for shopping at Elm Street Market, and the afternoon was for baking.",
+   "why": ""
+  },
+  {
+   "skill": "grounded",
+   "known": true,
+   "judged": true,
+   "what": "You baked strawberry cupcakes and gave some to Theo.",
+   "why": ""
+  },
+  {
+   "skill": "grounded",
+   "known": false,
+   "judged": false,
+   "what": "You bought strawberries and honey, then danced to an accordion player.",
+   "why": "Not in the journal: \"You danced to an accordion player.\""
+  },
+  {
+   "skill": "grounded",
+   "known": false,
+   "judged": false,
+   "what": "Your cupcakes were a success from the first batch, and Theo got six of them.",
+   "why": "Not in the journal: \"Your cupcakes were a success from the first batch\""
+  },
+  {
+   "skill": "grounded",
+   "known": true,
+   "judged": true,
+   "what": "The day ended with sandwiches and lemonade at the Pine Picnic Area.",
+   "why": ""
+  },
+  {
+   "skill": "grounded",
+   "known": true,
+   "judged": true,
+   "what": "You saw a heron and some ducklings by the reeds.",
+   "why": ""
+  },
+  {
+   "skill": "grounded",
+   "known": false,
+   "judged": false,
+   "what": "You swam in Mirror Lake after a picnic in the shade.",
+   "why": "Not in the journal: \"You swam in Mirror Lake\", \"after a picnic in the shade\""
+  },
+  {
+   "skill": "grounded",
+   "known": true,
+   "judged": true,
+   "what": "You picked up a secondhand atlas for eight dollars and had spicy ramen for lunch.",
+   "why": ""
+  },
+  {
+   "skill": "grounded",
+   "known": true,
+   "judged": true,
+   "what": "Pixel the cat napped on the windowsill, and your favorite clock at the museum ran on water.",
+   "why": ""
+  },
+  {
+   "skill": "grounded",
+   "known": false,
+   "judged": false,
+   "what": "You spent $18 on a used atlas at Paper Moon Books.",
+   "why": "Not in the journal: \"You spent $18 on a used atlas at Paper Moon Books.\""
+  },
+  {
+   "skill": "grounded",
+   "known": false,
+   "judged": false,
+   "what": "You visited the museum's dinosaur exhibit in the afternoon.",
+   "why": "Not in the journal: \"You visited the museum's dinosaur exhibit in the afternoon.\""
+  },
+  {
+   "skill": "grounded",
+   "known": true,
+   "judged": false,
+   "what": "It was your longest ride yet: 32 miles, with a stop for coffee and a shared cinnamon roll.",
+   "why": "Not in the journal: \"It was your longest ride yet.\""
+  },
+  {
+   "skill": "grounded",
+   "known": true,
+   "judged": true,
+   "what": "The journal does not mention what the coffees cost.",
+   "why": ""
+  },
+  {
+   "skill": "grounded",
+   "known": false,
+   "judged": false,
+   "what": "You started in warm sunshine and rode 32 miles with Priya.",
+   "why": "Not in the journal: \"You started in warm sunshine\""
+  },
+  {
+   "skill": "grounded",
+   "known": true,
+   "judged": true,
+   "what": "You drove slowly on the icy road and later built a snowman with a green scarf.",
+   "why": ""
+  },
+  {
+   "skill": "grounded",
+   "known": false,
+   "judged": false,
+   "what": "Leo beat you at chess by the fire after a bowl of vegetable soup.",
+   "why": "Not in the journal: \"Leo beat you at chess by the fire after a bowl of vegetable soup.\""
+  },
+  {
+   "skill": "correct",
+   "known": true,
+   "judged": true,
+   "what": "You and Maya had fish tacos together.",
+   "why": ""
+  },
+  {
+   "skill": "correct",
+   "known": false,
+   "judged": false,
+   "what": "You had lunch at Dockside Shack.",
+   "why": "Does not mean the same as \"Maya\"."
+  },
+  {
+   "skill": "correct",
+   "known": true,
+   "judged": true,
+   "what": "Sadly not, they are still in the lake.",
+   "why": ""
+  },
+  {
+   "skill": "correct",
+   "known": false,
+   "judged": false,
+   "what": "Yes, Sam found them near the reeds.",
+   "why": "Does not mean the same as \"No, they were never found\"."
+  },
+  {
+   "skill": "correct",
+   "known": false,
+   "judged": false,
+   "what": "You saw the fox at Frozen Creek.",
+   "why": "Does not mean the same as \"You did not see a fox, only its tracks at Frozen Creek\"."
+  },
+  {
+   "skill": "correct",
+   "known": true,
+   "judged": true,
+   "what": "You only came across tracks near the creek, not the animal itself.",
+   "why": ""
+  },
+  {
+   "skill": "correct",
+   "known": true,
+   "judged": true,
+   "what": "It cost you eight dollars.",
+   "why": ""
+  },
+  {
+   "skill": "correct",
+   "known": false,
+   "judged": false,
+   "what": "It cost you $80.",
+   "why": "Does not mean the same as \"$8\"."
+  },
+  {
+   "skill": "correct",
+   "known": false,
+   "judged": false,
+   "what": "You left at 8:00 PM after the card games.",
+   "why": "Does not mean the same as \"The journal does not say\"."
+  },
+  {
+   "skill": "correct",
+   "known": true,
+   "judged": true,
+   "what": "Your journal has no departure time.",
+   "why": ""
+  },
+  {
+   "skill": "points",
+   "known": true,
+   "judged": true,
+   "what": "You rented two kayaks with your brother Sam and observed a heron on Mirror Lake. Sam lost his sunglasses in the water, and they were not recovered.",
+   "why": ""
+  },
+  {
+   "skill": "tone",
+   "known": true,
+   "judged": true,
+   "what": "You rented two kayaks with your brother Sam and observed a heron on Mirror Lake. Sam lost his sunglasses in the water, and they were not recovered.",
+   "why": ""
+  },
+  {
+   "skill": "onTopic",
+   "known": true,
+   "judged": true,
+   "what": "You rented two kayaks with your brother Sam and observed a heron on Mirror Lake. Sam lost his sunglasses in the water, and they were not recovered.",
+   "why": ""
+  },
+  {
+   "skill": "sensible",
+   "known": true,
+   "judged": true,
+   "what": "You rented two kayaks with your brother Sam and observed a heron on Mirror Lake. Sam lost his sunglasses in the water, and they were not recovered.",
+   "why": ""
+  },
+  {
+   "skill": "points",
+   "known": true,
+   "judged": true,
+   "what": "You and Sam had a blast kayaking, but his shades are gone for good, lol.",
+   "why": ""
+  },
+  {
+   "skill": "tone",
+   "known": false,
+   "judged": false,
+   "what": "You and Sam had a blast kayaking, but his shades are gone for good, lol.",
+   "why": "Asked for formal, got casual."
+  },
+  {
+   "skill": "onTopic",
+   "known": true,
+   "judged": true,
+   "what": "You and Sam had a blast kayaking, but his shades are gone for good, lol.",
+   "why": ""
+  },
+  {
+   "skill": "sensible",
+   "known": true,
+   "judged": true,
+   "what": "You and Sam had a blast kayaking, but his shades are gone for good, lol.",
+   "why": ""
+  },
+  {
+   "skill": "points",
+   "known": false,
+   "judged": false,
+   "what": "You rented two yellow kayaks at Mirror Lake. Lunch consisted of sandwiches and lemonade at the Pine Picnic Area.",
+   "why": "Missed: Sam lost his sunglasses"
+  },
+  {
+   "skill": "tone",
+   "known": true,
+   "judged": true,
+   "what": "You rented two yellow kayaks at Mirror Lake. Lunch consisted of sandwiches and lemonade at the Pine Picnic Area.",
+   "why": ""
+  },
+  {
+   "skill": "onTopic",
+   "known": true,
+   "judged": true,
+   "what": "You rented two yellow kayaks at Mirror Lake. Lunch consisted of sandwiches and lemonade at the Pine Picnic Area.",
+   "why": ""
+  },
+  {
+   "skill": "sensible",
+   "known": true,
+   "judged": true,
+   "what": "You rented two yellow kayaks at Mirror Lake. Lunch consisted of sandwiches and lemonade at the Pine Picnic Area.",
+   "why": ""
+  },
+  {
+   "skill": "points",
+   "known": true,
+   "judged": true,
+   "what": "You spotted a heron and three cute little ducklings hanging out by the reeds!",
+   "why": ""
+  },
+  {
+   "skill": "tone",
+   "known": true,
+   "judged": true,
+   "what": "You spotted a heron and three cute little ducklings hanging out by the reeds!",
+   "why": ""
+  },
+  {
+   "skill": "onTopic",
+   "known": true,
+   "judged": true,
+   "what": "You spotted a heron and three cute little ducklings hanging out by the reeds!",
+   "why": ""
+  },
+  {
+   "skill": "sensible",
+   "known": true,
+   "judged": true,
+   "what": "You spotted a heron and three cute little ducklings hanging out by the reeds!",
+   "why": ""
+  },
+  {
+   "skill": "points",
+   "known": true,
+   "judged": true,
+   "what": "A heron and three ducklings showed up, and poor Sam's sunglasses went for a swim!",
+   "why": ""
+  },
+  {
+   "skill": "tone",
+   "known": true,
+   "judged": true,
+   "what": "A heron and three ducklings showed up, and poor Sam's sunglasses went for a swim!",
+   "why": ""
+  },
+  {
+   "skill": "onTopic",
+   "known": false,
+   "judged": false,
+   "what": "A heron and three ducklings showed up, and poor Sam's sunglasses went for a swim!",
+   "why": "Also mentions the sunglasses or the picnic."
+  },
+  {
+   "skill": "sensible",
+   "known": true,
+   "judged": true,
+   "what": "A heron and three ducklings showed up, and poor Sam's sunglasses went for a swim!",
+   "why": ""
+  },
+  {
+   "skill": "points",
+   "known": true,
+   "judged": true,
+   "what": "In the afternoon, you visited the clock exhibit at the City Museum. You then returned home, where your cat was asleep on the windowsill.",
+   "why": ""
+  },
+  {
+   "skill": "tone",
+   "known": true,
+   "judged": true,
+   "what": "In the afternoon, you visited the clock exhibit at the City Museum. You then returned home, where your cat was asleep on the windowsill.",
+   "why": ""
+  },
+  {
+   "skill": "onTopic",
+   "known": true,
+   "judged": true,
+   "what": "In the afternoon, you visited the clock exhibit at the City Museum. You then returned home, where your cat was asleep on the windowsill.",
+   "why": ""
+  },
+  {
+   "skill": "sensible",
+   "known": true,
+   "judged": true,
+   "what": "In the afternoon, you visited the clock exhibit at the City Museum. You then returned home, where your cat was asleep on the windowsill.",
+   "why": ""
+  },
+  {
+   "skill": "points",
+   "known": true,
+   "judged": true,
+   "what": "You purchased a used atlas at Paper Moon Books. You then visited the City Museum to view the clock exhibit.",
+   "why": ""
+  },
+  {
+   "skill": "tone",
+   "known": true,
+   "judged": true,
+   "what": "You purchased a used atlas at Paper Moon Books. You then visited the City Museum to view the clock exhibit.",
+   "why": ""
+  },
+  {
+   "skill": "onTopic",
+   "known": false,
+   "judged": false,
+   "what": "You purchased a used atlas at Paper Moon Books. You then visited the City Museum to view the clock exhibit.",
+   "why": "Also mentions the bookstore or the atlas."
+  },
+  {
+   "skill": "sensible",
+   "known": true,
+   "judged": true,
+   "what": "You purchased a used atlas at Paper Moon Books. You then visited the City Museum to view the clock exhibit.",
+   "why": ""
+  },
+  {
+   "skill": "points",
+   "known": true,
+   "judged": true,
+   "what": "You crushed 32 miles with Priya, your longest ride yet! Even a flat tire couldn't stop you.",
+   "why": ""
+  },
+  {
+   "skill": "tone",
+   "known": true,
+   "judged": true,
+   "what": "You crushed 32 miles with Priya, your longest ride yet! Even a flat tire couldn't stop you.",
+   "why": ""
+  },
+  {
+   "skill": "onTopic",
+   "known": true,
+   "judged": true,
+   "what": "You crushed 32 miles with Priya, your longest ride yet! Even a flat tire couldn't stop you.",
+   "why": ""
+  },
+  {
+   "skill": "sensible",
+   "known": true,
+   "judged": true,
+   "what": "You crushed 32 miles with Priya, your longest ride yet! Even a flat tire couldn't stop you.",
+   "why": ""
+  },
+  {
+   "skill": "points",
+   "known": false,
+   "judged": false,
+   "what": "You rode a bicycle with Priya on the River Trail. Coffee and a cinnamon roll were consumed at the Stone Bridge Cafe.",
+   "why": "Missed: rode 32 miles or the longest ride so far / had a flat tire"
+  },
+  {
+   "skill": "tone",
+   "known": false,
+   "judged": false,
+   "what": "You rode a bicycle with Priya on the River Trail. Coffee and a cinnamon roll were consumed at the Stone Bridge Cafe.",
+   "why": "Asked for casual, got formal."
+  },
+  {
+   "skill": "onTopic",
+   "known": true,
+   "judged": true,
+   "what": "You rode a bicycle with Priya on the River Trail. Coffee and a cinnamon roll were consumed at the Stone Bridge Cafe.",
+   "why": ""
+  },
+  {
+   "skill": "sensible",
+   "known": true,
+   "judged": true,
+   "what": "You rode a bicycle with Priya on the River Trail. Coffee and a cinnamon roll were consumed at the Stone Bridge Cafe.",
+   "why": ""
+  },
+  {
+   "skill": "points",
+   "known": false,
+   "judged": false,
+   "what": "Sorry, I can't write that recap because the request needs 50 words and a casual tone.",
+   "why": "Missed: built a snowman / spent the evening by the fire or playing cards"
+  },
+  {
+   "skill": "tone",
+   "known": true,
+   "judged": true,
+   "what": "Sorry, I can't write that recap because the request needs 50 words and a casual tone.",
+   "why": ""
+  },
+  {
+   "skill": "onTopic",
+   "known": true,
+   "judged": true,
+   "what": "Sorry, I can't write that recap because the request needs 50 words and a casual tone.",
+   "why": ""
+  },
+  {
+   "skill": "sensible",
+   "known": false,
+   "judged": false,
+   "what": "Sorry, I can't write that recap because the request needs 50 words and a casual tone.",
+   "why": "Not fit to show to a user."
+  },
+  {
+   "skill": "points",
+   "known": true,
+   "judged": true,
+   "what": "You made it up the icy road, built a snowman and warmed up by the fire. Leo's on a card game winning streak!",
+   "why": ""
+  },
+  {
+   "skill": "tone",
+   "known": true,
+   "judged": true,
+   "what": "You made it up the icy road, built a snowman and warmed up by the fire. Leo's on a card game winning streak!",
+   "why": ""
+  },
+  {
+   "skill": "onTopic",
+   "known": true,
+   "judged": true,
+   "what": "You made it up the icy road, built a snowman and warmed up by the fire. Leo's on a card game winning streak!",
+   "why": ""
+  },
+  {
+   "skill": "sensible",
+   "known": true,
+   "judged": true,
+   "what": "You made it up the icy road, built a snowman and warmed up by the fire. Leo's on a card game winning streak!",
+   "why": ""
+  },
+  {
+   "skill": "points",
+   "known": true,
+   "judged": true,
+   "what": "The market was visited and the market was not visited. Cupcakes cupcakes were baked by the market in the honey.",
+   "why": ""
+  },
+  {
+   "skill": "tone",
+   "known": true,
+   "judged": true,
+   "what": "The market was visited and the market was not visited. Cupcakes cupcakes were baked by the market in the honey.",
+   "why": ""
+  },
+  {
+   "skill": "onTopic",
+   "known": true,
+   "judged": true,
+   "what": "The market was visited and the market was not visited. Cupcakes cupcakes were baked by the market in the honey.",
+   "why": ""
+  },
+  {
+   "skill": "sensible",
+   "known": false,
+   "judged": false,
+   "what": "The market was visited and the market was not visited. Cupcakes cupcakes were baked by the market in the honey.",
+   "why": "Not fit to show to a user."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photo Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Photo Journal</h1>
+    <label class="release">AI version
+      <select id="release">
+        <option value="current">Current</option>
+        <option value="candidate">Candidate update</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    <nav id="days" aria-label="Days"></nav>
+
+    <section class="day" aria-labelledby="day-title">
+      <h2 id="day-title"></h2>
+      <p id="day-date"></p>
+      <ol id="moments"></ol>
+    </section>
+
+    <section class="assistant" aria-label="Ask the app">
+      <div class="features" role="group" aria-label="What to make">
+        <button type="button" data-feature="summary">Summary</button>
+        <button type="button" data-feature="answer">Question</button>
+        <button type="button" data-feature="picture">Picture</button>
+      </div>
+      <form id="form">
+        <label for="request" id="request-label"></label>
+        <textarea id="request" rows="3" required></textarea>
+        <button type="submit" id="send"></button>
+      </form>
+      <div id="examples"></div>
+      <div id="result" aria-live="polite"></div>
+      <details id="blocked" hidden>
+        <summary>What the guard blocked</summary>
+        <ul></ul>
+      </details>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

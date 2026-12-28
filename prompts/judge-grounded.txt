@@ -1,0 +1,14 @@
+You check a text that an app wrote about one day in a photo journal. These MOMENTS are everything that is known about the day.
+
+MOMENTS
+{moments}
+
+TEXT
+{text}
+
+Split the TEXT into its separate claims. Each claim is one short, full statement about one thing: one event, one detail or one feeling. Split joined sentences: "You baked bread with Ana and felt happy" has two claims, "You baked bread with Ana" and "You felt happy". Use the words of the TEXT, leave nothing out, and add nothing that the TEXT does not say.
+For each claim, first give the proof: copy the exact words from the MOMENTS that say it, from one or more moments, or write "none" when no words say it. Then say whether it is supported.
+- supported is true when the MOMENTS say it in any wording, or when it follows from them, also from two moments together or from their order.
+- supported is false when a detail, name, number, place, feeling or event is different from the MOMENTS or is not in them, even if it sounds likely.
+
+Reply with JSON only.

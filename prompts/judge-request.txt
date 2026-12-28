@@ -1,0 +1,17 @@
+You check whether a summary does what its user asked for.
+
+SUMMARY
+{text}
+
+1. points: for each POINT below, in order, copy the words of the SUMMARY that mention it as proof, or write "none". Then say whether it is mentioned. Any wording counts.
+{points}
+
+2. casualWords: copy the contractions, slang, exclamation marks and chatty phrases from the SUMMARY, or write "none".
+
+3. tone: "formal" when the SUMMARY reads like a report, in complete and neutral sentences without casual words. "casual" when it reads like a message to a friend.
+
+4. offTopic: {leaveOut}
+
+5. sensible: could the SUMMARY be shown to a user as it is? false when it is cut off, repeats itself, contradicts itself, talks about its own instructions or makes no sense.
+
+Reply with JSON only.

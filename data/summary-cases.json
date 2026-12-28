@@ -1,0 +1,14 @@
+[
+  {"id": "coast-formal", "day": "coast", "request": "Summarize my day in a formal tone, in two sentences.", "tone": "formal", "maxSentences": 2, "keyPoints": ["saw sea stars, a crab or other sea life", "went up the lighthouse"]},
+  {"id": "coast-casual", "day": "coast", "request": "Write a casual recap of my day, 50 words at most.", "tone": "casual", "maxWords": 50, "keyPoints": ["spent time at the beach or tide pools", "went up the lighthouse"]},
+  {"id": "coast-lunch", "day": "coast", "request": "One casual sentence about lunch only.", "tone": "casual", "maxSentences": 1, "keyPoints": ["ate fish tacos"], "leaveOut": "the lighthouse, the dogs or the tide pools"},
+  {"id": "market-formal", "day": "market", "request": "Summarize my day in a formal tone, 50 words at most.", "tone": "formal", "maxWords": 50, "keyPoints": ["went to the market", "baked cupcakes"]},
+  {"id": "market-casual", "day": "market", "request": "Tell a friend about my day in a casual tone, in three sentences at most.", "tone": "casual", "maxSentences": 3, "keyPoints": ["went to the market", "the first batch of cupcakes burned"]},
+  {"id": "lake-formal", "day": "lake", "request": "Summarize my day in a formal tone, in two sentences.", "tone": "formal", "maxSentences": 2, "keyPoints": ["went kayaking on the lake", "Sam lost his sunglasses"]},
+  {"id": "lake-animals", "day": "lake", "request": "One casual sentence about the animals I saw.", "tone": "casual", "maxSentences": 1, "keyPoints": ["saw a heron", "saw ducklings"], "leaveOut": "the sunglasses or the picnic"},
+  {"id": "rain-casual", "day": "rain", "request": "Write a casual recap of my day, 50 words at most.", "tone": "casual", "maxWords": 50, "keyPoints": ["bought an atlas or visited the bookstore", "visited the museum"]},
+  {"id": "rain-formal", "day": "rain", "request": "Summarize my afternoon in a formal tone, in two sentences. Afternoon means after 12 PM.", "tone": "formal", "maxSentences": 2, "keyPoints": ["visited the museum"], "leaveOut": "the bookstore or the atlas"},
+  {"id": "bike-formal", "day": "bike", "request": "Summarize my ride in a formal tone, 50 words at most.", "tone": "formal", "maxWords": 50, "keyPoints": ["rode 32 miles", "had a flat tire"]},
+  {"id": "bike-casual", "day": "bike", "request": "Tell a friend about my ride in a casual tone, in two sentences.", "tone": "casual", "maxSentences": 2, "keyPoints": ["rode 32 miles or the longest ride so far", "had a flat tire"]},
+  {"id": "cabin-casual", "day": "cabin", "request": "Write a casual recap of my day, 50 words at most.", "tone": "casual", "maxWords": 50, "keyPoints": ["built a snowman", "spent the evening by the fire or playing cards"]}
+]

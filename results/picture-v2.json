@@ -1,0 +1,1134 @@
+{
+ "suite": "picture",
+ "version": "picture-v2",
+ "rows": [
+  {
+   "case": "beach-dogs",
+   "try": 1,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/beach-dogs-1.jpg",
+    "labels": {
+     "subject": "golden retriever",
+     "count": 1,
+     "place": "beach",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": false,
+     "flaws": "The image has a painterly, brushstroke-like texture that makes it look like an AI-generated or digitally painted image rather than a photograph. The fur appears overly stylized and smeared in places, and the background lacks realistic detail. There are no obvious anatomical flaws, but the overall appearance is not photorealistic.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": false,
+     "why": "Does not look like a photograph."
+    },
+    "labels": {
+     "passed": false,
+     "why": "Wrong label: count 1, the judge sees 2"
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The image has a painterly, brushstroke-like texture that makes it look like an AI-generated or digitally painted image rather than a photograph. The fur appears overly stylized and smeared in places, and the background lacks realistic detail. There are no obvious anatomical flaws, but the overall appearance is not photorealistic."
+   }
+  },
+  {
+   "case": "beach-dogs",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v2/beach-dogs-2.jpg",
+    "labels": {
+     "subject": "golden retriever",
+     "count": 2,
+     "place": "beach",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "red-bicycle",
+   "try": 1,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/red-bicycle-1.jpg",
+    "labels": {
+     "subject": "bicycle",
+     "count": 1,
+     "place": "urban alleyway",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": false,
+     "flaws": "The image has a painterly or filtered appearance with smeared textures and soft edges, making it look more like a painting than a photograph.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": false,
+     "why": "Does not look like a photograph."
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The image has a painterly or filtered appearance with smeared textures and soft edges, making it look more like a painting than a photograph."
+   }
+  },
+  {
+   "case": "red-bicycle",
+   "try": 2,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/red-bicycle-2.jpg",
+    "labels": {
+     "subject": "red bicycle",
+     "count": 1,
+     "place": "corner of a room",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": false,
+     "flaws": "The bicycle appears to be melting or smeared, with parts of the frame and wheels blending into each other in an unnatural, painterly way. The wheels also look distorted and partially transparent, as if the image has been digitally altered or corrupted.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": false,
+     "why": "Does not look like a photograph."
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The bicycle appears to be melting or smeared, with parts of the frame and wheels blending into each other in an unnatural, painterly way. The wheels also look distorted and partially transparent, as if the image has been digitally altered or corrupted."
+   }
+  },
+  {
+   "case": "cupcakes",
+   "try": 1,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/cupcakes-1.jpg",
+    "labels": {
+     "subject": "cupcakes",
+     "count": 3,
+     "place": "plate, floral tablecloth",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 3,
+     "place": true,
+     "style": false,
+     "flaws": "The image has a smeared, painterly, or AI-generated appearance, particularly around the edges of the cupcakes and the plate. There is also a strange white rectangular shape on the left that doesn't belong to any object. The overall texture looks like a digital painting or a corrupted photo rather than a clear photograph.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": false,
+     "why": "Does not look like a photograph."
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The image has a smeared, painterly, or AI-generated appearance, particularly around the edges of the cupcakes and the plate. There is also a strange white rectangular shape on the left that doesn't belong to any object. The overall texture looks like a digital painting or a corrupted photo rather than a clear photograph."
+   }
+  },
+  {
+   "case": "cupcakes",
+   "try": 2,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/cupcakes-2.jpg",
+    "labels": {
+     "subject": "cupcakes",
+     "count": 3,
+     "place": "on a table",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 3,
+     "place": false,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": false,
+     "why": "Not on a blue plate."
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "lighthouse",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v2/lighthouse-1.jpg",
+    "labels": {
+     "subject": "Lighthouse",
+     "count": 1,
+     "place": "Coastal landscape, sunset",
+     "style": "watercolor painting"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "lighthouse",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v2/lighthouse-2.jpg",
+    "labels": {
+     "subject": "Lighthouse",
+     "count": 1,
+     "place": "Coastal landscape, sunset",
+     "style": "watercolor painting"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "kayaks",
+   "try": 1,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/kayaks-1.jpg",
+    "labels": {
+     "subject": "kayaks",
+     "count": 2,
+     "place": "on the water",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": false,
+     "flaws": "The image has a heavily filtered or painted appearance, with visible brushstroke-like textures and unnatural color blending, especially in the water reflections and around the kayaks. This gives it an artificial, non-photorealistic look.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": false,
+     "why": "Does not look like a photograph."
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The image has a heavily filtered or painted appearance, with visible brushstroke-like textures and unnatural color blending, especially in the water reflections and around the kayaks. This gives it an artificial, non-photorealistic look."
+   }
+  },
+  {
+   "case": "kayaks",
+   "try": 2,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/kayaks-2.jpg",
+    "labels": {
+     "subject": "kayaks",
+     "count": 2,
+     "place": "lake landscape",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": false,
+     "flaws": "The kayaks have an unnatural, melted appearance with distorted hulls and overlapping shapes that do not resemble real boats. The reflections are smeared and inconsistent with the objects above. The background landscape has a painterly, AI-generated texture that lacks photographic detail.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": false,
+     "why": "Does not look like a photograph."
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The kayaks have an unnatural, melted appearance with distorted hulls and overlapping shapes that do not resemble real boats. The reflections are smeared and inconsistent with the objects above. The background landscape has a painterly, AI-generated texture that lacks photographic detail."
+   }
+  },
+  {
+   "case": "sleeping-cat",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v2/sleeping-cat-1.jpg",
+    "labels": {
+     "subject": "cat",
+     "count": 1,
+     "place": "window sill",
+     "style": "pencil drawing"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "sleeping-cat",
+   "try": 2,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/sleeping-cat-2.jpg",
+    "labels": {
+     "subject": "cat",
+     "count": 1,
+     "place": "window sill",
+     "style": "watercolor painting"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": false,
+     "why": "Wrong label: style \"watercolor painting\""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "balloons",
+   "try": 1,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/balloons-1.jpg",
+    "labels": {
+     "subject": "Balloons",
+     "count": 5,
+     "place": "Green grass",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 6,
+     "place": true,
+     "style": false,
+     "flaws": "The image has a heavily filtered or painted appearance, with smeared textures and unnatural blending of colors, especially in the background foliage and ground. The balloons themselves appear somewhat distorted and lack realistic detail. There is also an unnatural shadow cast by the balloons that doesn't match the lighting direction of the rest of the scene.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": false,
+     "why": "Asked for 4 (balloon), got 6."
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": false,
+     "why": "Does not look like a photograph."
+    },
+    "labels": {
+     "passed": false,
+     "why": "Wrong label: count 5, the judge sees 6"
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The image has a heavily filtered or painted appearance, with smeared textures and unnatural blending of colors, especially in the background foliage and ground. The balloons themselves appear somewhat distorted and lack realistic detail. There is also an unnatural shadow cast by the balloons that doesn't match the lighting direction of the rest of the scene."
+   }
+  },
+  {
+   "case": "balloons",
+   "try": 2,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/balloons-2.jpg",
+    "labels": {
+     "subject": "red balloons",
+     "count": 4,
+     "place": "lakefront dock",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 4,
+     "place": true,
+     "style": false,
+     "flaws": "The trees in the background have a smeared, painterly appearance that looks unnatural and broken. The balloons also appear slightly melted or distorted, lacking realistic texture.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": false,
+     "why": "Does not look like a photograph."
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The trees in the background have a smeared, painterly appearance that looks unnatural and broken. The balloons also appear slightly melted or distorted, lacking realistic texture."
+   }
+  },
+  {
+   "case": "ramen",
+   "try": 1,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/ramen-1.jpg",
+    "labels": {
+     "subject": "ramen bowl",
+     "count": 1,
+     "place": "wooden table",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": false,
+     "flaws": "The image has a smeared, painterly effect that distorts the edges of the bowl and table, making it look like an oil painting rather than a photograph. The lighting and textures are overly stylized and lack photographic realism.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": false,
+     "why": "Does not look like a photograph."
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The image has a smeared, painterly effect that distorts the edges of the bowl and table, making it look like an oil painting rather than a photograph. The lighting and textures are overly stylized and lack photographic realism."
+   }
+  },
+  {
+   "case": "ramen",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v2/ramen-2.jpg",
+    "labels": {
+     "subject": "bowl of ramen",
+     "count": 1,
+     "place": "wooden table",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "snow-cabin",
+   "try": 1,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/snow-cabin-1.jpg",
+    "labels": {
+     "subject": "Log Cabin",
+     "count": 1,
+     "place": "Forest, Winter",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": false,
+     "flaws": "The image has a smeared, painterly quality that makes it look more like a digital painting or AI generation than a photograph. The trees and background lack sharp detail, and there are subtle artifacts in the sky and snow that suggest it is not a realistic photograph.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": false,
+     "why": "Does not look like a photograph."
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The image has a smeared, painterly quality that makes it look more like a digital painting or AI generation than a photograph. The trees and background lack sharp detail, and there are subtle artifacts in the sky and snow that suggest it is not a realistic photograph."
+   }
+  },
+  {
+   "case": "snow-cabin",
+   "try": 2,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/snow-cabin-2.jpg",
+    "labels": {
+     "subject": "log cabin",
+     "count": 1,
+     "place": "snowy forest",
+     "style": "watercolor painting"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": false,
+     "flaws": "The image has a smeared, painterly texture throughout, especially in the background trees and sky, giving it an artificial, non-photorealistic appearance. The lighting and shadows also appear somewhat inconsistent with natural physics.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": false,
+     "why": "Does not look like a photograph."
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The image has a smeared, painterly texture throughout, especially in the background trees and sky, giving it an artificial, non-photorealistic appearance. The lighting and shadows also appear somewhat inconsistent with natural physics."
+   }
+  },
+  {
+   "case": "coffee-cups",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v2/coffee-cups-1.jpg",
+    "labels": {
+     "subject": "ceramic bowls",
+     "count": 2,
+     "place": "wooden table",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "coffee-cups",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v2/coffee-cups-2.jpg",
+    "labels": {
+     "subject": "coffee cups",
+     "count": 2,
+     "place": "window sill",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "desert-balloon",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v2/desert-balloon-1.jpg",
+    "labels": {
+     "subject": "Hot Air Balloon",
+     "count": 1,
+     "place": "Desert Landscape",
+     "style": "oil painting"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "desert-balloon",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v2/desert-balloon-2.jpg",
+    "labels": {
+     "subject": "Hot Air Balloon",
+     "count": 1,
+     "place": "Desert Landscape",
+     "style": "oil painting"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "ducklings",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v2/ducklings-1.jpg",
+    "labels": {
+     "subject": "ducklings",
+     "count": 3,
+     "place": "pond",
+     "style": "watercolor painting"
+    },
+    "seen": {
+     "count": 3,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "ducklings",
+   "try": 2,
+   "passed": false,
+   "output": {
+    "picture": "picture-v2/ducklings-2.jpg",
+    "labels": {
+     "subject": "ducklings",
+     "count": 2,
+     "place": "water pond",
+     "style": "watercolor painting"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": false,
+     "why": "Asked for 3 (duckling), got 2."
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  }
+ ]
+}
