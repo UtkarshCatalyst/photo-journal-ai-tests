@@ -14,6 +14,7 @@
     "exam": "node evals/exam.js",
     "evaluate": "node evals/run.js",
     "compare": "node evals/compare.js",
+    "duel": "node evals/duel.js",
     "table": "node evals/table.js"
   },
   "engines": {

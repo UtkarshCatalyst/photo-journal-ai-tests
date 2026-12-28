@@ -45,10 +45,11 @@ const picture = {
   async run(version, one, attempt) {
     const { bytes } = features.picture(version, one.id, attempt);
     const labels = await features.label(bytes);
-    const { seen, marks } = await judgePicture(one, bytes);
+    const { seen, marks, quality } = await judgePicture(one, bytes);
     return {
       output: { picture: `${version}/${one.id}-${attempt}.jpg`, labels, seen },
       marks: { file: code(checks.pictureProblems(bytes)), ...marks, labels: await judgeLabels(one, bytes, labels, seen) },
+      quality, // not part of the score
     };
   },
 };

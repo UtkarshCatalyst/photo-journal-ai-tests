@@ -4,7 +4,7 @@
 //   1. It answers small yes/no or "what do you see" questions, never "give this a score from 1 to 10".
 //   2. It does not hear what the right answer would be, where that could lead it. It counts the dogs or names
 //      the tone, and code compares that with the request.
-//   3. It copies the proof first and gives its mark second. Asked for a mark alone, it guesses more.
+//   3. It has to copy its proof from the text. Asked for a mark alone, it guesses more.
 //   4. A reply that cannot be read is a fail, so a broken judge can never hand out passes.
 const { fill, prompt } = require('../app/data');
 const { ask } = require('../app/models');
@@ -29,6 +29,7 @@ const SCHEMAS = {
   }),
   picture: object({ count: { type: 'integer' }, place: yesNo, style: yesNo, flaws: { type: 'string' }, usable: yesNo }),
   labels: object({ subject: yesNo, place: yesNo }),
+  pair: object({ flawsFirst: words, flawsSecond: words, winner: { type: 'string', enum: ['first', 'second'] } }),
 };
 
 async function askJudge(user, schema, images) {
@@ -95,7 +96,7 @@ async function judgePicture(request, bytes) {
   const seen = await askJudge(fill(prompt('judge-picture'), request), SCHEMAS.picture, images);
   if (!seen) {
     const failed = mark(false, UNREADABLE);
-    return { seen, marks: { count: failed, place: failed, style: failed, quality: failed } };
+    return { seen, marks: { count: failed, place: failed, style: failed }, quality: failed };
   }
   return {
     seen,
@@ -103,9 +104,18 @@ async function judgePicture(request, bytes) {
       count: mark(seen.count === request.count, `Asked for ${request.count} (${request.subject}), got ${seen.count}.`),
       place: mark(seen.place === true, `Not ${request.place}.`),
       style: mark(seen.style === true, `Does not look like a ${request.style}.`),
-      quality: mark(seen.usable === true, `Visible flaw: ${seen.flaws}`),
     },
+    // Only advice for a person. The judge failed its exam on this one (see the README), so it decides nothing.
+    quality: mark(seen.usable === true, `Possible flaw: ${seen.flaws}`),
   };
+}
+
+// Which of two pictures for the same request looks better? Spotting a flaw in one picture is hard for a small judge.
+// Comparing two is easier. The caller asks twice with the order swapped, because judges can prefer the first or the second.
+async function judgePair(request, first, second) {
+  const images = [first.toString('base64'), second.toString('base64')];
+  const verdict = await askJudge(fill(prompt('judge-pair'), request), SCHEMAS.pair, images);
+  return verdict || { winner: null };
 }
 
 // Are the labels right for the picture itself? A picture can be wrong and still have right labels.
@@ -120,4 +130,4 @@ async function judgeLabels(request, bytes, labels, seen) {
   return mark(wrong.length === 0, `Wrong label: ${wrong.join(', ')}`);
 }
 
-module.exports = { judgeGrounded, judgeAnswer, judgeRequest, judgePicture, judgeLabels };
+module.exports = { judgeGrounded, judgeAnswer, judgeRequest, judgePicture, judgePair, judgeLabels };

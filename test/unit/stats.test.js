@@ -1,5 +1,5 @@
 const assert = require('node:assert/strict');
-const { agreement, change, gate } = require('../../judge/stats');
+const { agreement, gate } = require('../../judge/stats');
 
 // Makes results for 12 cases with 2 tries each. "passes" says how many of the 24 tries pass.
 const run = (passes) => Array.from({ length: 24 }, (_, i) => ({ case: `case-${i % 12}`, passed: i < passes }));
@@ -22,7 +22,7 @@ describe('The quality gate', () => {
   });
 
   it('gives the same verdict every time for the same results', () => {
-    assert.deepEqual(change(run(20), run(15)), change(run(20), run(15)));
+    assert.deepEqual(gate(run(20), run(15)), gate(run(20), run(15)));
   });
 
   it('refuses to compare runs with different cases', () => {

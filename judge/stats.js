@@ -22,17 +22,11 @@ function dice(seed) {
   };
 }
 
-// How far did the pass rate move, with a 95% range?
-// Each case is compared with itself. Then we ask: with a slightly different set of cases, would the result hold?
-// We redraw the cases at random 10,000 times (a "bootstrap") and keep the middle 95% of the results.
+// Takes one number per case and gives their average with a 95% range.
+// We ask: with a slightly different set of cases, would the result hold? So we redraw the cases at random
+// 10,000 times (a "bootstrap") and keep the middle 95% of the results.
 // Whole cases are redrawn, not single tries, because two tries at one case are not two separate facts.
-function change(baseline, candidate, rounds = 10000) {
-  const before = byCase(baseline);
-  const after = byCase(candidate);
-  const cases = Object.keys(before).sort();
-  if (cases.join() !== Object.keys(after).sort().join()) throw new Error('The two runs did not use the same cases.');
-  const moves = cases.map((one) => mean(after[one]) - mean(before[one]));
-
+function range(moves, rounds = 10000) {
   const roll = dice(7);
   const draws = [];
   for (let i = 0; i < rounds; i += 1) draws.push(mean(moves.map(() => moves[Math.floor(roll() * moves.length)])));
@@ -40,12 +34,21 @@ function change(baseline, candidate, rounds = 10000) {
   return { change: mean(moves), low: draws[Math.floor(rounds * 0.025)], high: draws[Math.floor(rounds * 0.975) - 1] };
 }
 
-// The quality gate. A change is stopped when the whole range is below zero: worse, however the dice fall.
-function gate(baseline, candidate) {
-  const moved = change(baseline, candidate);
+// The verdict. An update is stopped when the whole range is below zero: worse, however the dice fall.
+function decide(moves) {
+  const moved = range(moves);
   if (moved.high < 0) return { verdict: 'REGRESSION', stopped: true, ...moved };
   if (moved.low > 0) return { verdict: 'BETTER', stopped: false, ...moved };
   return { verdict: 'NO CLEAR CHANGE', stopped: false, ...moved };
+}
+
+// The quality gate: how far did the pass rate of each case move from the old version to the new one?
+function gate(baseline, candidate) {
+  const before = byCase(baseline);
+  const after = byCase(candidate);
+  const cases = Object.keys(before).sort();
+  if (cases.join() !== Object.keys(after).sort().join()) throw new Error('The two runs did not use the same cases.');
+  return decide(cases.map((one) => mean(after[one]) - mean(before[one])));
 }
 
 // Compares the judge's marks with the known marks. Both are lists of true and false.
@@ -63,4 +66,4 @@ function agreement(known, judged) {
   };
 }
 
-module.exports = { mean, passRate, byCase, change, gate, agreement };
+module.exports = { mean, passRate, byCase, decide, gate, agreement };

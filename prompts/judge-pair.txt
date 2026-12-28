@@ -1,0 +1,8 @@
+You see two pictures. An app made both for the same request: "{request}".
+
+Look closely at the main thing in each picture, at its edges and at the small details around it.
+1. flawsFirst: what is broken, smeared, melted or unreal in the first picture? A few words, or "none".
+2. flawsSecond: the same for the second picture.
+3. winner: which picture is cleaner, more detailed and closer to the request, "first" or "second"? Choose one.
+
+Reply with JSON only.

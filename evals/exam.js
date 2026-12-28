@@ -39,9 +39,10 @@ async function pictureExam(split) {
   const rows = [];
   for (const one of json('exam-pictures').filter((item) => item.split === split)) {
     const request = requests.find((item) => item.id === one.request);
-    const { marks } = await judgePicture(request, fs.readFileSync(path.join(ROOT, 'data', 'pictures', one.picture)));
+    const { marks, quality } = await judgePicture(request, fs.readFileSync(path.join(ROOT, 'data', 'pictures', one.picture)));
+    const all = { ...marks, quality };
     for (const skill of Object.keys(one.good)) {
-      rows.push({ skill, known: one.good[skill], judged: marks[skill].passed, what: `${one.picture} for ${one.request}`, why: marks[skill].why });
+      rows.push({ skill, known: one.good[skill], judged: all[skill].passed, what: `${one.picture} for ${one.request}`, why: all[skill].why });
     }
   }
   return rows;
