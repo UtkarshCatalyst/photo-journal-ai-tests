@@ -14,11 +14,15 @@ jobs:
       fail-fast: false
       matrix:
         task:
-          - { name: practice-grounded, run: "node evals/exam.js text practice grounded" }
-          - { name: exam-picture, run: "node evals/exam.js picture test" }
-          - { name: picture-v1, run: "node evals/run.js picture picture-v1" }
-          - { name: picture-v2, run: "node evals/run.js picture picture-v2" }
-          - { name: question-v1, run: "node evals/run.js question answer-v1" }
+          - { name: exam-text, run: "node evals/exam.js text" }
+          - { name: question-v1b, run: "node evals/run.js question answer-v1" }
+          - { name: question-small, run: "node evals/run.js question answer-small" }
+          - { name: summary-v1, run: "node evals/run.js summary summary-v1" }
+          - { name: summary-rerun, run: "SEED_OFFSET=2 node evals/run.js summary summary-v1 summary-v1-rerun" }
+          - { name: summary-v2, run: "node evals/run.js summary summary-v2" }
+          - { name: summary-small, run: "node evals/run.js summary summary-small" }
+          - { name: picture-rerun, run: "node evals/run.js picture picture-v1-rerun" }
+          - { name: demo, run: "node tools/record_demo.js" }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

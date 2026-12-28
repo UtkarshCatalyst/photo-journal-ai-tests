@@ -15,7 +15,7 @@ const question = {
       output,
       marks: {
         correct: await judgeAnswer(one.question, one.reference, output),
-        grounded: await judgeGrounded(day(one.day), output),
+        grounded: await judgeGrounded(day(one.day), output, one.question),
       },
       // Not part of the score. Saved to show what the usual ways of comparing text would have said.
       compared: { exact: checks.exactMatch(output, one.reference), contains: checks.containsMatch(output, one.reference) },

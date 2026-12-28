@@ -29,7 +29,8 @@ const guardedSummary = (version, dayId, request) =>
   guardedText(day(dayId), (seed) => features.summarize(version, dayId, request, seed), { maxWords: 120 });
 
 const guardedAnswer = (version, dayId, question) =>
-  guardedText(day(dayId), (seed) => features.answer(version, dayId, question, seed), { maxWords: 60 });
+  guardedText(day(dayId), (seed) => features.answer(version, dayId, question, seed), { maxWords: 60 },
+    (theDay, text) => judgeGrounded(theDay, text, question));
 
 async function guardedPicture(version, requestId) {
   const request = features.pictureRequest(requestId);

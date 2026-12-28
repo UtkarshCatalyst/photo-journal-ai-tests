@@ -3,11 +3,18 @@
 const jpeg = require('jpeg-js');
 
 const words = (text) => text.split(/\s+/).filter(Boolean).length;
-const splitSentences = (text) => {
+const sentences = (text) => {
   const parts = new Intl.Segmenter('en', { granularity: 'sentence' }).segment(text);
-  return [...parts].map((part) => part.segment.trim()).filter((part) => /[a-z0-9]/i.test(part));
+  return [...parts].filter((part) => /[a-z0-9]/i.test(part.segment)).length;
 };
-const sentences = (text) => splitSentences(text).length;
+
+// Is this claim really made of the words of this text? True when at least 6 in 10 of its longer words are in it.
+function comesFrom(claim, text) {
+  const longer = (value) => value.toLowerCase().match(/[\p{L}\p{N}]{4,}|\p{N}+/gu) || [];
+  const known = new Set(longer(text));
+  const mine = longer(claim);
+  return mine.length === 0 || mine.filter((word) => known.has(word)).length / mine.length >= 0.6;
+}
 
 // Returns a list of problems. An empty list means the text passed.
 function textProblems(text, { maxWords, maxSentences } = {}) {
@@ -46,4 +53,4 @@ function pictureProblems(bytes, size = 768) {
   return problems;
 }
 
-module.exports = { words, sentences, splitSentences, textProblems, exactMatch, containsMatch, pictureProblems };
+module.exports = { words, sentences, comesFrom, textProblems, exactMatch, containsMatch, pictureProblems };

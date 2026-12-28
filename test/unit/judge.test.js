@@ -37,22 +37,32 @@ describe('Reading the judge', () => {
     forget();
   });
 
-  const fine = { proof: 'Baked cupcakes', invented: 'none', supported: true };
+  const baked = { claim: 'You baked cupcakes', proof: 'Baked cupcakes', supported: true };
 
-  it('passes a text when every sentence is supported', async () => {
-    reply = { sentences: [fine, fine] };
-    assert.equal((await judge.judgeGrounded(day, 'You baked. It was at home.')).passed, true);
+  it('passes a text when every claim is supported', async () => {
+    reply = { claims: [baked] };
+    assert.equal((await judge.judgeGrounded(day, 'You baked cupcakes.')).passed, true);
   });
 
-  it('fails a text when one of its sentences invents something', async () => {
-    reply = { sentences: [fine, { proof: 'none', invented: 'won a prize', supported: false }] };
-    const mark = await judge.judgeGrounded(day, 'You baked cupcakes. You won a prize.');
-    assert.deepEqual(mark, { passed: false, why: 'Not in the journal: "won a prize"' });
+  it('fails a text when one of its claims has no support', async () => {
+    reply = { claims: [baked, { claim: 'You won a prize', proof: 'none', supported: false }] };
+    const mark = await judge.judgeGrounded(day, 'You baked cupcakes and won a prize.');
+    assert.deepEqual(mark, { passed: false, why: 'Not in the journal: "You won a prize"' });
   });
 
-  it('fails a text when the judge skipped a sentence', async () => {
-    reply = { sentences: [fine] };
-    assert.equal((await judge.judgeGrounded(day, 'You baked cupcakes. You won a prize.')).passed, false);
+  it('ignores a claim that the judge made up itself', async () => {
+    reply = { claims: [baked, { claim: 'The cupcakes were spicy and expensive', proof: 'none', supported: false }] };
+    assert.equal((await judge.judgeGrounded(day, 'You baked cupcakes.')).passed, true);
+  });
+
+  it('does not call "the journal does not say" an invention', async () => {
+    reply = { claims: [{ claim: "The journal doesn't say who came", proof: 'none', supported: false }] };
+    assert.equal((await judge.judgeGrounded(day, "The journal doesn't say who came.")).passed, true);
+  });
+
+  it('fails a text when nothing is left to check', async () => {
+    reply = { claims: [{ claim: 'The water clock was spicy', proof: 'none', supported: true }] };
+    assert.equal((await judge.judgeGrounded(day, 'You baked cupcakes.')).passed, false);
   });
 
   it('counts an unreadable verdict as a fail', async () => {
