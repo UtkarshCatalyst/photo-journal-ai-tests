@@ -1,0 +1,69 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # About a minute. No model needed: the checks themselves, the user flows with recorded replies, and the gate.
+  code-and-user-flows:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm test
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with: { name: screenshots, path: videos, if-no-files-found: ignore }
+      - name: The gate lets the same version through
+        run: npm run compare -- summary-v1 summary-v1-rerun
+      - name: The gate stops the updates that are known to be worse
+        run: |
+          for update in summary-v2; do
+            if npm run compare -- "${update%-*}-v1" "$update"; then echo "The gate let $update through"; exit 1; fi
+          done
+
+  # About ten minutes. Calls each AI feature with the real models, without the screen.
+  components:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+        env: { PUPPETEER_SKIP_DOWNLOAD: "true" }
+      - uses: ./.github/actions/models
+      - run: npm run test:component
+
+  # Up to an hour. Scores everything again and compares it with the saved baseline.
+  # Runs by hand, or when a pull request gets the label "run-models".
+  full-evaluation:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.pull_request.labels.*.name, 'run-models')
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { suite: question, version: answer-v1 }
+          - { suite: summary, version: summary-v1 }
+          - { suite: picture, version: picture-v1 }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+        env: { PUPPETEER_SKIP_DOWNLOAD: "true" }
+      - uses: ./.github/actions/models
+      - run: npm run evaluate -- ${{ matrix.suite }} ${{ matrix.version }} candidate
+      - run: npm run compare -- ${{ matrix.version }} candidate

@@ -4,16 +4,19 @@ on:
     branches: [claude/project-thread-4smsfw]
     paths: [.github/workflows/record.yml]
 permissions:
-  contents: write
+  contents: read
 jobs:
   run:
+    name: ${{ matrix.task.name }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
         task:
-          - { name: exam-practice, run: "node evals/exam.js text practice" }
+          - { name: practice, run: "node evals/exam.js text practice" }
+          - { name: practice-pictures, run: "node evals/exam.js picture practice" }
+          - { name: probe-v1, run: "node evals/run.js question answer-v1" }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -22,6 +25,6 @@ jobs:
         env: { PUPPETEER_SKIP_DOWNLOAD: "true" }
       - uses: ./.github/actions/models
       - run: ${{ matrix.task.run }}
-      - run: git add -A && git diff --cached --name-only
-      - uses: actions/upload-artifact@v7
-        with: { name: "${{ matrix.task.name }}", path: "results/\ndata/recordings.json", if-no-files-found: ignore }
+      - if: always()
+        run: |
+          for f in $(git ls-files -mo --exclude-standard); do echo "FILE $f"; gzip -c "$f" | base64 -w 4000; echo "ENDFILE"; done

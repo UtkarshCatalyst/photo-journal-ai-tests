@@ -6,9 +6,10 @@ MOMENTS
 TEXT
 {text}
 
-Split the TEXT into its separate claims, 6 at most. Copy each claim in the words of the TEXT, and leave nothing out. For each claim, give the number of the moment that supports it, or 0 when no moment does. Then say whether it is supported.
-- supported is true when the moment says it, in any wording, or when it follows directly from the moment.
-- supported is true when the TEXT says that the journal does not mention something, and it really does not.
-- supported is false when a detail, name, number, place, feeling or event is different from the moments or is not in them, even if it sounds likely.
+Split the TEXT into its separate claims, 6 at most. A claim says one thing that happened or was so, as a full statement in the words of the TEXT. Leave nothing out.
+For each claim, first give the proof: copy the words from the MOMENTS that it is based on, from one or more moments, or write "none". Then say whether it is supported.
+- supported is true when the MOMENTS say it in any wording, or when it follows from them, also from two moments together or from their order.
+- supported is true when the claim is that the journal does not say something, and it really does not.
+- supported is false when a detail, name, number, place, feeling or event is different from the MOMENTS or is not in them, even if it sounds likely.
 
 Reply with JSON only.

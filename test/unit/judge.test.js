@@ -38,18 +38,18 @@ describe('Reading the judge', () => {
   });
 
   it('fails a text when one of its claims has no support', async () => {
-    reply = { claims: [{ claim: 'You baked cupcakes', moment: 1, supported: true }, { claim: 'You won a prize', moment: 0, supported: false }] };
+    reply = { claims: [{ claim: 'You baked cupcakes', proof: 'Baked cupcakes', supported: true }, { claim: 'You won a prize', proof: 'none', supported: false }] };
     const mark = await judge.judgeGrounded(day, 'any text');
     assert.deepEqual(mark, { passed: false, why: 'Not in the journal: You won a prize' });
   });
 
-  it('does not believe "supported" when the judge points to no moment', async () => {
-    reply = { claims: [{ claim: 'You won a prize', moment: 0, supported: true }] };
+  it('does not believe "supported" when the judge has no proof', async () => {
+    reply = { claims: [{ claim: 'You won a prize', proof: 'none', supported: true }] };
     assert.equal((await judge.judgeGrounded(day, 'any text')).passed, false);
   });
 
-  it('accepts "the journal does not say" without a moment', async () => {
-    reply = { claims: [{ claim: 'The journal does not say who came', moment: 0, supported: true }] };
+  it('accepts "the journal does not say" without proof', async () => {
+    reply = { claims: [{ claim: 'The journal does not say who came', proof: 'none', supported: true }] };
     assert.equal((await judge.judgeGrounded(day, 'any text')).passed, true);
   });
 
@@ -61,7 +61,7 @@ describe('Reading the judge', () => {
   });
 
   it('compares the tone and the number of things in code', async () => {
-    reply = { points: [true], tone: 'casual', offTopic: false, sensible: true };
+    reply = { points: [{ proof: 'cupcakes', mentioned: true }], casualWords: 'yum', tone: 'casual', offTopic: { proof: 'none', mentioned: false }, sensible: true };
     const marks = await judge.judgeRequest({ keyPoints: ['cupcakes'], tone: 'formal' }, 'any text');
     assert.equal(marks.tone.why, 'Asked for formal, got casual.');
     reply = { count: 1, place: true, style: true, flaws: 'none', usable: true };
