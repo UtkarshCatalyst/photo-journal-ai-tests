@@ -11,8 +11,8 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
 
 // "current" is what users get. "candidate" is the update that is waiting for the tests to approve it.
 const RELEASES = {
-  current: { summary: 'summary-v1', answer: 'answer-v1', picture: 'picture-v1' },
-  candidate: { summary: 'summary-v2', answer: 'answer-v1', picture: 'picture-v2' },
+  current: { summary: 'summary-v2', answer: 'answer-v1', picture: 'picture-v1' },
+  candidate: { summary: 'summary-v3', answer: 'answer-v1', picture: 'picture-v2' },
 };
 
 const API = {

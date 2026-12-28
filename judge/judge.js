@@ -45,7 +45,7 @@ const mark = (passed, why) => ({ passed, why: passed ? '' : why });
 const UNREADABLE = 'The judge gave no readable verdict.';
 
 // "The journal does not say" invents nothing. If it is the right thing to say is for judgeAnswer to decide.
-const SAYS_NOTHING = /\b(journal|notes?|moments?|entry|entries|that|it)\b.*(\bnot\b|n't|\bno\b).*\b(say|mention|document|record|state|list|specif)/i;
+const SAYS_NOTHING = /(\bnot\b|n't|\bno\b).{0,20}\b(say|said|mention|document|record|stated|list|specif|know)/i;
 
 // Is every claim in the text backed by the notes of that day? For an answer, the judge also needs the question.
 async function judgeGrounded(day, text, question = '') {

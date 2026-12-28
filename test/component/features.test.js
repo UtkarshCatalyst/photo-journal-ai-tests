@@ -6,7 +6,7 @@ const suites = require('../../evals/suites');
 
 const QUICK = {
   question: { version: 'answer-v1', cases: ['taco-friend', 'lighthouse-steps', 'atlas-price'] },
-  summary: { version: 'summary-v1', cases: ['lake-formal', 'bike-formal'] },
+  summary: { version: 'summary-v2', cases: ['lake-formal', 'bike-formal'] },
   picture: { version: 'picture-v1', cases: ['red-bicycle', 'lighthouse'] },
 };
 

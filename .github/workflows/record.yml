@@ -14,9 +14,12 @@ jobs:
       fail-fast: false
       matrix:
         task:
-          - { name: picture-rerun, run: "node evals/run.js picture picture-v1-rerun" }
-          - { name: duel-v2, run: "node evals/duel.js picture-v1 picture-v2" }
-          - { name: duel-rerun, run: "node evals/duel.js picture-v1 picture-v1-rerun" }
+          - { name: summary-v2-new, run: "node evals/run.js summary summary-v2" }
+          - { name: summary-v2-rerun, run: "SEED_OFFSET=2 node evals/run.js summary summary-v2 summary-v2-rerun" }
+          - { name: summary-small-new, run: "node evals/run.js summary summary-small" }
+          - { name: question-v1c, run: "node evals/run.js question answer-v1" }
+          - { name: question-smallc, run: "node evals/run.js question answer-small" }
+          - { name: demo-new, run: "node tools/record_demo.js" }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

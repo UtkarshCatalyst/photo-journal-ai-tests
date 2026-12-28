@@ -9,7 +9,7 @@ const requests = json('picture-requests');
 
 async function main() {
   for (const { day, request } of examples.answer) console.log(request, await guardedAnswer('answer-v1', day, request));
-  for (const version of ['summary-v1', 'summary-v2']) {
+  for (const version of ['summary-v2', 'summary-v3']) {
     for (const { day, request } of examples.summary) console.log(version, request, await guardedSummary(version, day, request));
   }
   for (const version of ['picture-v1', 'picture-v2']) {

@@ -6,9 +6,9 @@ const { ask } = require('./models');
 const versions = require('./versions');
 
 async function writeText(version, dayId, request, seed) {
-  const { model, prompt: name } = version;
+  const { model, prompt: name, temperature } = version;
   const user = `MOMENTS OF ${day(dayId).date}\n${momentLines(day(dayId))}\n\nREQUEST\n${request}`;
-  return ask({ model, system: prompt(name), user, seed, temperature: 0.7, longest: 220 });
+  return ask({ model, system: prompt(name), user, seed, temperature, longest: 220 });
 }
 
 const summarize = (version, dayId, request, seed = 1) => writeText(versions.summary[version], dayId, request, seed);

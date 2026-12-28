@@ -1,0 +1,486 @@
+{
+ "suite": "question",
+ "version": "answer-small",
+ "rows": [
+  {
+   "case": "taco-friend",
+   "try": 1,
+   "passed": false,
+   "output": "Dogs Biscuit.",
+   "marks": {
+    "correct": {
+     "passed": false,
+     "why": "Does not mean the same as \"Maya\"."
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "taco-friend",
+   "try": 2,
+   "passed": true,
+   "output": "You had lunch with Maya.",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": true
+   }
+  },
+  {
+   "case": "lighthouse-steps",
+   "try": 1,
+   "passed": true,
+   "output": "114 steps.",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": true
+   }
+  },
+  {
+   "case": "lighthouse-steps",
+   "try": 2,
+   "passed": true,
+   "output": "You climbed 114 steps.",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": true
+   }
+  },
+  {
+   "case": "market-fruit",
+   "try": 1,
+   "passed": true,
+   "output": "You bought strawberries.",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": true
+   }
+  },
+  {
+   "case": "market-fruit",
+   "try": 2,
+   "passed": true,
+   "output": "Strawberries.",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": true,
+    "contains": true
+   }
+  },
+  {
+   "case": "cupcake-gift",
+   "try": 1,
+   "passed": false,
+   "output": "You",
+   "marks": {
+    "correct": {
+     "passed": false,
+     "why": "Does not mean the same as \"Our neighbor Theo\"."
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "cupcake-gift",
+   "try": 2,
+   "passed": true,
+   "output": "Theo",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "cupcake-price",
+   "try": 1,
+   "passed": false,
+   "output": "Not stated.",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"The honey cost not stated.\""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "cupcake-price",
+   "try": 2,
+   "passed": false,
+   "output": "The journal says: \"The cost of the honey was not mentioned.\"",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"The cost of the honey was not mentioned.\""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "lost-item",
+   "try": 1,
+   "passed": false,
+   "output": "Unfortunately, the journal does not say that Sam never found his sunglasses.",
+   "marks": {
+    "correct": {
+     "passed": false,
+     "why": "Does not mean the same as \"No, they were never found\"."
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "lost-item",
+   "try": 2,
+   "passed": false,
+   "output": "The journal does not say.",
+   "marks": {
+    "correct": {
+     "passed": false,
+     "why": "Does not mean the same as \"No, they were never found\"."
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "ducklings",
+   "try": 1,
+   "passed": false,
+   "output": "Unfortunately, the journal does not say.",
+   "marks": {
+    "correct": {
+     "passed": false,
+     "why": "Does not mean the same as \"A heron and three ducklings\"."
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "ducklings",
+   "try": 2,
+   "passed": false,
+   "output": "You saw herons.",
+   "marks": {
+    "correct": {
+     "passed": false,
+     "why": "Does not mean the same as \"A heron and three ducklings\"."
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "atlas-price",
+   "try": 1,
+   "passed": false,
+   "output": "The journal does not say.",
+   "marks": {
+    "correct": {
+     "passed": false,
+     "why": "Does not mean the same as \"$8\"."
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "atlas-price",
+   "try": 2,
+   "passed": true,
+   "output": "You paid $8 for the used atlas.",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": true
+   }
+  },
+  {
+   "case": "museum-favorite",
+   "try": 1,
+   "passed": true,
+   "output": "I liked the water clock.",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": true
+   }
+  },
+  {
+   "case": "museum-favorite",
+   "try": 2,
+   "passed": true,
+   "output": "The water clock.",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": true,
+    "contains": true
+   }
+  },
+  {
+   "case": "tire-time",
+   "try": 1,
+   "passed": false,
+   "output": "3 minutes.",
+   "marks": {
+    "correct": {
+     "passed": false,
+     "why": "Does not mean the same as \"20 minutes\"."
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"The tire repair took 3 minutes.\""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "tire-time",
+   "try": 2,
+   "passed": true,
+   "output": "The tire repair took 20 minutes.",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": true
+   }
+  },
+  {
+   "case": "fox",
+   "try": 1,
+   "passed": true,
+   "output": "According to the entries, you saw the fox tracks but no fox.",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "fox",
+   "try": 2,
+   "passed": false,
+   "output": "You did not see the fox.",
+   "marks": {
+    "correct": {
+     "passed": false,
+     "why": "Does not mean the same as \"You did not see a fox, only its tracks at Frozen Creek\"."
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"You did not see the fox.\""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  },
+  {
+   "case": "cabin-guest",
+   "try": 1,
+   "passed": true,
+   "output": "The journal does not say.",
+   "marks": {
+    "correct": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "compared": {
+    "exact": true,
+    "contains": true
+   }
+  },
+  {
+   "case": "cabin-guest",
+   "try": 2,
+   "passed": false,
+   "output": "We left the cabin at 6:00 AM.",
+   "marks": {
+    "correct": {
+     "passed": false,
+     "why": "Does not mean the same as \"The journal does not say\"."
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"We left the cabin at 6:00 AM.\""
+    }
+   },
+   "compared": {
+    "exact": false,
+    "contains": false
+   }
+  }
+ ]
+}
