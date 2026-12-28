@@ -25,12 +25,17 @@ jobs:
         if: failure()
         with: { name: screenshots, path: videos, if-no-files-found: ignore }
       - name: The gate lets the same version through
-        run: npm run compare -- summary-v2 summary-v2-rerun
+        run: |
+          npm run compare -- summary-v2 summary-v2-rerun
+          npm run compare -- picture-v1 picture-v1-rerun
+          npm run duel -- picture-v1 picture-v1-rerun saved
       - name: The gate stops the updates that are known to be worse
         run: |
-          for update in summary-v2; do
-            if npm run compare -- "${update%-*}-v1" "$update"; then echo "The gate let $update through"; exit 1; fi
-          done
+          must_stop() { if "$@"; then echo "The gate let a bad update through"; exit 1; fi; }
+          must_stop npm run compare -- summary-v2 summary-v3
+          must_stop npm run compare -- answer-v1 answer-small
+          must_stop npm run compare -- picture-v1 picture-v2
+          must_stop npm run duel -- picture-v1 picture-v2 saved
 
   # About ten minutes. Calls each AI feature with the real models, without the screen.
   components:

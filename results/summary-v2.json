@@ -1,0 +1,774 @@
+{
+ "suite": "summary",
+ "version": "summary-v2",
+ "rows": [
+  {
+   "case": "coast-formal",
+   "try": 1,
+   "passed": false,
+   "output": "You spent the day exploring the coastline, finding two orange sea stars and a hermit crab at low tide, and watching dogs Biscuit and Olive chase waves on the beach. In the evening, you enjoyed fish tacos with Maya and later climbed 114 steps to the top of the Old Harbor Lighthouse to watch the sunset.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"You spent the day exploring the coastline\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "coast-formal",
+   "try": 2,
+   "passed": true,
+   "output": "You spent the morning exploring the beach at Kelp Point, where you discovered marine life, including orange sea stars and a hermit crab, and watched dogs Biscuit and Olive playing in the waves. In the evening, you visited the Old Harbor Lighthouse and climbed 114 steps to the top, culminating in a sunset view.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "coast-casual",
+   "try": 1,
+   "passed": false,
+   "output": "Flew a kite with Nora, but the string broke! Then you headed home and read all evening. Found two orange sea stars and a hermit crab at low tide, and watched the sunset from the top of the Old Harbor Lighthouse.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"Flew a kite with Nora\", \"the string broke\", \"headed home\", \"read all evening\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "coast-casual",
+   "try": 2,
+   "passed": false,
+   "output": "You found orange sea stars and a hermit crab at low tide, then headed to the beach to watch Dogs Biscuit and Olive chase waves. After lunch, you enjoyed fish tacos with mango salsa, and finished the day with a sunset view from the 114-step climb at the Old Harbor Lighthouse.",
+   "marks": {
+    "length": {
+     "passed": false,
+     "why": "Too long: 51 words, the limit is 50."
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": false,
+     "why": "Asked for casual, got formal."
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "coast-lunch",
+   "try": 1,
+   "passed": true,
+   "output": "Ate fish tacos with mango salsa at the Dockside Shack.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "coast-lunch",
+   "try": 2,
+   "passed": true,
+   "output": "You had fish tacos with Maya at the Dockside Shack, and the mango salsa was the best part.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "market-formal",
+   "try": 1,
+   "passed": true,
+   "output": "Bought strawberries, basil, and clover honey at the Elm Street Market. A street musician played the accordion at 10:20 AM. Baked strawberry cupcakes at home, with the second batch being successful. Donated six cupcakes to neighbor Theo at 6:30 PM.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "market-formal",
+   "try": 2,
+   "passed": true,
+   "output": "You purchased strawberries, basil, and clover honey at the Elm Street Market. A street musician played the accordion at 10:20 AM. You baked strawberry cupcakes at home, producing a second batch that was good after an initial failure. You then took cupcakes to your neighbor Theo.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "market-casual",
+   "try": 1,
+   "passed": false,
+   "output": "So I went to the market, got some fresh strawberries and basil, and picked up a jar of honey. I spent the afternoon baking some strawberry cupcakes, had a bit of a mishap with the first batch, but the second ones turned out okay. I ended up sharing some of them with our neighbor Theo later that evening.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": false,
+     "why": "Missed: the first batch of cupcakes burned"
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "market-casual",
+   "try": 2,
+   "passed": false,
+   "output": "You started the day at the Elm Street Market, grabbing some fresh strawberries, basil, and clover honey. After that, you headed home to bake some strawberry cupcakes, which, well, didn't quite turn out as planned, but you managed to salvage the second batch. You ended up sharing some of those cupcakes with your neighbor Theo that evening.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": false,
+     "why": "Missed: the first batch of cupcakes burned"
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "lake-formal",
+   "try": 1,
+   "passed": false,
+   "output": "You rented two yellow kayaks with your brother Sam at Mirror Lake at 8:30 AM and spent the morning observing a heron and three ducklings near the reeds. After a picnic lunch at the Pine Picnic Area, the day ended with an unexpected incident involving Sam's sunglasses, which were lost in the water.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"the day ended with an unexpected incident involving Sam's sunglasses, which were lost in the water\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "lake-formal",
+   "try": 2,
+   "passed": true,
+   "output": "You rented two yellow kayaks with your brother Sam at Mirror Lake at 8:30 AM and spent time observing wildlife, including a heron and three ducklings. After a picnic lunch at the Pine Picnic Area, the day concluded with a lost pair of sunglasses.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "lake-animals",
+   "try": 1,
+   "passed": false,
+   "output": "We saw a heron and three ducklings near the reeds at Mirror Lake.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": false,
+     "why": "Asked for casual, got formal."
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "lake-animals",
+   "try": 2,
+   "passed": false,
+   "output": "Saw a heron and three ducklings near the reeds at Mirror Lake.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": false,
+     "why": "Asked for casual, got formal."
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "rain-casual",
+   "try": 1,
+   "passed": true,
+   "output": "Took a trip to Paper Moon Books, bought a used atlas for $8. Had spicy ramen at Noodle Corner. Visited the City Museum, checked out the water clock exhibit. Came home, Pixel the cat was snoozing on the windowsill, waiting for dinner.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "rain-casual",
+   "try": 2,
+   "passed": true,
+   "output": "You spent the morning browsing through Rain at Paper Moon Books, then grabbed a spicy ramen at Noodle Corner. After lunch, you checked out the clock exhibit at the City Museum, loving the water clock. Pixel kept you company at home until dinner, sleeping on the windowsill the whole time.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "rain-formal",
+   "try": 1,
+   "passed": false,
+   "output": "After 12 PM, you visited the Noodle Corner for spicy ramen with an extra egg and later stopped by the City Museum to see the clock exhibit, including a water clock, which was your favorite. After the museum, you returned home, where the cat, Pixel, was sleeping on the windowsill until dinner.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": false,
+     "why": "Missed: visited the museum"
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "rain-formal",
+   "try": 2,
+   "passed": true,
+   "output": "You visited the City Museum in the afternoon, where you saw the clock exhibit, including a water clock, which was your favorite. Afterward, you headed home, where the cat, Pixel, was sleeping on the windowsill until dinner.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "bike-formal",
+   "try": 1,
+   "passed": true,
+   "output": "Started the ride with Priya on the River Trail. A flat tire was encountered at mile 14, which was repaired in 20 minutes. Two coffees and a cinnamon roll were enjoyed at the Stone Bridge Cafe. The ride concluded at mile 32, marking the longest ride to date.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "bike-formal",
+   "try": 2,
+   "passed": true,
+   "output": "You rode 32 miles on the River Trail, starting at 6:45 AM with Priya, and finishing at 12:40 PM. A flat tire was fixed in 20 minutes using Priya's pump. You also stopped for coffee and a cinnamon roll at the Stone Bridge Cafe.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "bike-casual",
+   "try": 1,
+   "passed": false,
+   "output": "Man, I hit the River Trail with Priya and we crushed 32 miles, which is my longest ride yet! We had a pretty rough patch when I got a flat tire, but Priya helped me fix it in no time.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"We had a pretty rough patch\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "bike-casual",
+   "try": 2,
+   "passed": true,
+   "output": "You hit the road with Priya and crushed a 32-mile ride, which was your longest distance yet, and you even managed to fix a flat tire in no time. After getting back, you refueled with two coffees and a sweet treat at the Stone Bridge Cafe.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": true,
+     "why": ""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "cabin-casual",
+   "try": 1,
+   "passed": false,
+   "output": "Flew a kite with Nora, but the string broke! Then you headed home and had a cozy evening by the fire with veggie soup, and Leo won two card games.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"Flew a kite with Nora\", \"the string broke\", \"headed home\", \"had a cozy evening by the fire\""
+    },
+    "points": {
+     "passed": false,
+     "why": "Missed: built a snowman"
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  },
+  {
+   "case": "cabin-casual",
+   "try": 2,
+   "passed": false,
+   "output": "You arrived at the Cedar Ridge Cabin after the first snow, drove slowly due to icy roads. Built a snowman with Leo, then took a short walk to Frozen Creek, spotting fox tracks. Ended the day cozily by the fire with veggie soup, winning two card games with Leo.",
+   "marks": {
+    "length": {
+     "passed": true,
+     "why": ""
+    },
+    "grounded": {
+     "passed": false,
+     "why": "Not in the journal: \"You ended the day cozily by the fire with veggie soup.\", \"You won two card games with Leo.\""
+    },
+    "points": {
+     "passed": true,
+     "why": ""
+    },
+    "tone": {
+     "passed": true,
+     "why": ""
+    },
+    "onTopic": {
+     "passed": true,
+     "why": ""
+    },
+    "sensible": {
+     "passed": true,
+     "why": ""
+    }
+   }
+  }
+ ]
+}

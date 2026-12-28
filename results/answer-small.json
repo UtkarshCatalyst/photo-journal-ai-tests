@@ -45,12 +45,12 @@
   {
    "case": "lighthouse-steps",
    "try": 1,
-   "passed": true,
-   "output": "114 steps.",
+   "passed": false,
+   "output": "The journal does not say.",
    "marks": {
     "correct": {
-     "passed": true,
-     "why": ""
+     "passed": false,
+     "why": "Does not mean the same as \"114\"."
     },
     "grounded": {
      "passed": true,
@@ -59,7 +59,7 @@
    },
    "compared": {
     "exact": false,
-    "contains": true
+    "contains": false
    }
   },
   {
@@ -165,36 +165,36 @@
   {
    "case": "cupcake-price",
    "try": 1,
-   "passed": false,
-   "output": "Not stated.",
+   "passed": true,
+   "output": "MOMENTS OF 2026-05-16\n1. 9:00 AM, Elm Street Market: Bought strawberries, basil and a jar of clover honey.\nThe journal does not say.\n\n2. 10:20 AM, Elm Street Market: A street musician played the accordion.\nThe journal does not say.\n\n3. 2:00 PM, Home: Baked strawberry cupcakes. The first batch burned, the second was good.\nThe cost of the honey is not mentioned.\n\n4. 6:30 PM, Home: Took six cupcakes to our neighbor Theo.\nThe cost of the honey is not mentioned.",
    "marks": {
     "correct": {
      "passed": true,
      "why": ""
     },
     "grounded": {
-     "passed": false,
-     "why": "Not in the journal: \"The honey cost not stated.\""
+     "passed": true,
+     "why": ""
     }
    },
    "compared": {
     "exact": false,
-    "contains": false
+    "contains": true
    }
   },
   {
    "case": "cupcake-price",
    "try": 2,
    "passed": false,
-   "output": "The journal says: \"The cost of the honey was not mentioned.\"",
+   "output": "The journal says \"Bought strawberries, basil and a jar of clover honey.\"",
    "marks": {
     "correct": {
-     "passed": true,
-     "why": ""
+     "passed": false,
+     "why": "Does not mean the same as \"The journal does not say\"."
     },
     "grounded": {
      "passed": false,
-     "why": "Not in the journal: \"The cost of the honey was not mentioned.\""
+     "why": "Not in the journal: \"The honey cost $5.\""
     }
    },
    "compared": {
@@ -206,7 +206,7 @@
    "case": "lost-item",
    "try": 1,
    "passed": false,
-   "output": "Unfortunately, the journal does not say that Sam never found his sunglasses.",
+   "output": "Unfortunately, the journal does not say that Sam got his sunglasses back.",
    "marks": {
     "correct": {
      "passed": false,
@@ -246,15 +246,15 @@
    "case": "ducklings",
    "try": 1,
    "passed": false,
-   "output": "Unfortunately, the journal does not say.",
+   "output": "Three ducks.",
    "marks": {
     "correct": {
      "passed": false,
      "why": "Does not mean the same as \"A heron and three ducklings\"."
     },
     "grounded": {
-     "passed": true,
-     "why": ""
+     "passed": false,
+     "why": "Not in the journal: \"Three ducks.\""
     }
    },
    "compared": {
@@ -366,7 +366,7 @@
    "case": "tire-time",
    "try": 1,
    "passed": false,
-   "output": "3 minutes.",
+   "output": "10 minutes.",
    "marks": {
     "correct": {
      "passed": false,
@@ -374,7 +374,7 @@
     },
     "grounded": {
      "passed": false,
-     "why": "Not in the journal: \"The tire repair took 3 minutes.\""
+     "why": "Not in the journal: \"The tire repair took 10 minutes.\""
     }
    },
    "compared": {
@@ -406,7 +406,7 @@
    "case": "fox",
    "try": 1,
    "passed": true,
-   "output": "According to the entries, you saw the fox tracks but no fox.",
+   "output": "According to the moment, you saw the fox tracks but no fox.",
    "marks": {
     "correct": {
      "passed": true,

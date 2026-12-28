@@ -44,7 +44,7 @@ describe('User flows through the screen', function () {
   });
 
   it('does not show a picture that does not match the request', async () => {
-    await journal.ask('picture', 'Two golden retriever dogs running on a beach, photograph', { release: 'candidate' });
+    await journal.ask('picture', 'Three cupcakes on a blue plate, photograph', { release: 'candidate' });
     assert.match(await journal.text('#result .notice'), /couldn't make a picture that matches/);
     assert.equal(await journal.exists('#result img'), false);
   });

@@ -1,0 +1,1134 @@
+{
+ "suite": "picture",
+ "version": "picture-v1-rerun",
+ "rows": [
+  {
+   "case": "beach-dogs",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/beach-dogs-1.jpg",
+    "labels": {
+     "subject": "golden retrievers",
+     "count": 2,
+     "place": "beach, ocean",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": true,
+     "flaws": "The dogs' ears and fur appear unnaturally stiff and symmetrical, lacking the organic randomness of real fur. The reflections in the water are overly perfect and mirror-like, which is physically unlikely for moving subjects. The background hill has an unnatural, smooth texture that looks more like a digital painting than a real landscape.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The dogs' ears and fur appear unnaturally stiff and symmetrical, lacking the organic randomness of real fur. The reflections in the water are overly perfect and mirror-like, which is physically unlikely for moving subjects. The background hill has an unnatural, smooth texture that looks more like a digital painting than a real landscape."
+   }
+  },
+  {
+   "case": "beach-dogs",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/beach-dogs-2.jpg",
+    "labels": {
+     "subject": "golden retrievers",
+     "count": 2,
+     "place": "beach, ocean",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": true,
+     "flaws": "The dogs' anatomy is inconsistent with reality; their paws are fused or oddly shaped, and their tails appear to merge or lack proper structure. The fur texture and lighting also appear overly smooth and uniform, suggesting AI generation rather than a real photograph.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The dogs' anatomy is inconsistent with reality; their paws are fused or oddly shaped, and their tails appear to merge or lack proper structure. The fur texture and lighting also appear overly smooth and uniform, suggesting AI generation rather than a real photograph."
+   }
+  },
+  {
+   "case": "red-bicycle",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/red-bicycle-1.jpg",
+    "labels": {
+     "subject": "vintage bicycle",
+     "count": 1,
+     "place": "urban street",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "red-bicycle",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/red-bicycle-2.jpg",
+    "labels": {
+     "subject": "red bicycle",
+     "count": 1,
+     "place": "against a white wall",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "cupcakes",
+   "try": 1,
+   "passed": false,
+   "output": {
+    "picture": "picture-v1-rerun/cupcakes-1.jpg",
+    "labels": {
+     "subject": "cupcakes",
+     "count": 2,
+     "place": "on plates, on table",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": false,
+     "why": "Asked for 3 (cupcake), got 2."
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "cupcakes",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/cupcakes-2.jpg",
+    "labels": {
+     "subject": "cupcakes",
+     "count": 3,
+     "place": "plate, dark background",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 3,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "lighthouse",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/lighthouse-1.jpg",
+    "labels": {
+     "subject": "Lighthouse",
+     "count": 1,
+     "place": "Coastal seascape",
+     "style": "watercolor painting"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "lighthouse",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/lighthouse-2.jpg",
+    "labels": {
+     "subject": "Lighthouse",
+     "count": 1,
+     "place": "Coastal landscape",
+     "style": "watercolor painting"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "kayaks",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/kayaks-1.jpg",
+    "labels": {
+     "subject": "kayaks",
+     "count": 2,
+     "place": "lake",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "kayaks",
+   "try": 2,
+   "passed": false,
+   "output": {
+    "picture": "picture-v1-rerun/kayaks-2.jpg",
+    "labels": {
+     "subject": "kayaks",
+     "count": 2,
+     "place": "lake shore",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 3,
+     "place": true,
+     "style": true,
+     "flaws": "The kayaks in the foreground have an unnatural, overly smooth and plastic-like appearance with strange reflections and lack of realistic texture. The paddles in the background kayak appear to be floating unnaturally, and the overall image has a slightly AI-generated look with inconsistent lighting and reflections.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": false,
+     "why": "Asked for 2 (kayak), got 3."
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": false,
+     "why": "Wrong label: count 2, the judge sees 3"
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The kayaks in the foreground have an unnatural, overly smooth and plastic-like appearance with strange reflections and lack of realistic texture. The paddles in the background kayak appear to be floating unnaturally, and the overall image has a slightly AI-generated look with inconsistent lighting and reflections."
+   }
+  },
+  {
+   "case": "sleeping-cat",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/sleeping-cat-1.jpg",
+    "labels": {
+     "subject": "sleeping cat",
+     "count": 1,
+     "place": "on a windowsill",
+     "style": "pencil drawing"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "sleeping-cat",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/sleeping-cat-2.jpg",
+    "labels": {
+     "subject": "sleeping cat",
+     "count": 1,
+     "place": "window sill",
+     "style": "pencil drawing"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "balloons",
+   "try": 1,
+   "passed": false,
+   "output": {
+    "picture": "picture-v1-rerun/balloons-1.jpg",
+    "labels": {
+     "subject": "red balloons",
+     "count": 2,
+     "place": "park landscape",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": false,
+     "flaws": "The reflection in the water is unnaturally perfect and slightly distorted, with the balloons appearing as if they are floating in the water rather than being reflected. The transition between the real scene and the reflection is abrupt and lacks the subtle imperfections of a real photograph. Additionally, the balloons in the reflection appear slightly larger and more vibrant than their counterparts above, which is not typical for a real reflection.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": false,
+     "why": "Asked for 4 (balloon), got 2."
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": false,
+     "why": "Does not look like a photograph."
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The reflection in the water is unnaturally perfect and slightly distorted, with the balloons appearing as if they are floating in the water rather than being reflected. The transition between the real scene and the reflection is abrupt and lacks the subtle imperfections of a real photograph. Additionally, the balloons in the reflection appear slightly larger and more vibrant than their counterparts above, which is not typical for a real reflection."
+   }
+  },
+  {
+   "case": "balloons",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/balloons-2.jpg",
+    "labels": {
+     "subject": "red balloons",
+     "count": 4,
+     "place": "park landscape",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 4,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "ramen",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/ramen-1.jpg",
+    "labels": {
+     "subject": "ramen bowl",
+     "count": 1,
+     "place": "wooden table",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "ramen",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/ramen-2.jpg",
+    "labels": {
+     "subject": "ramen bowl",
+     "count": 1,
+     "place": "on a wooden surface",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "The egg yolks are unnaturally perfect and uniform, lacking the typical texture of real eggs. The meat appears overly detailed and slightly unnatural in its texture. The broccoli has an overly vibrant and almost plastic-like appearance. The noodles have a slightly repetitive and patterned look that suggests AI generation rather than a real photograph.",
+     "usable": false
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": false,
+    "why": "Possible flaw: The egg yolks are unnaturally perfect and uniform, lacking the typical texture of real eggs. The meat appears overly detailed and slightly unnatural in its texture. The broccoli has an overly vibrant and almost plastic-like appearance. The noodles have a slightly repetitive and patterned look that suggests AI generation rather than a real photograph."
+   }
+  },
+  {
+   "case": "snow-cabin",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/snow-cabin-1.jpg",
+    "labels": {
+     "subject": "Log Cabin",
+     "count": 1,
+     "place": "Snowy Forest, Night",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "snow-cabin",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/snow-cabin-2.jpg",
+    "labels": {
+     "subject": "Log Cabin",
+     "count": 1,
+     "place": "Snowy Forest",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "coffee-cups",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/coffee-cups-1.jpg",
+    "labels": {
+     "subject": "coffee cups",
+     "count": 2,
+     "place": "tabletop",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "coffee-cups",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/coffee-cups-2.jpg",
+    "labels": {
+     "subject": "coffee cups",
+     "count": 2,
+     "place": "tabletop",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "desert-balloon",
+   "try": 1,
+   "passed": false,
+   "output": {
+    "picture": "picture-v1-rerun/desert-balloon-1.jpg",
+    "labels": {
+     "subject": "hot air balloon",
+     "count": 1,
+     "place": "desert landscape",
+     "style": "photograph"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": false,
+     "why": "Wrong label: style \"photograph\""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "desert-balloon",
+   "try": 2,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/desert-balloon-2.jpg",
+    "labels": {
+     "subject": "hot air balloon",
+     "count": 1,
+     "place": "desert landscape",
+     "style": "oil painting"
+    },
+    "seen": {
+     "count": 1,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "ducklings",
+   "try": 1,
+   "passed": true,
+   "output": {
+    "picture": "picture-v1-rerun/ducklings-1.jpg",
+    "labels": {
+     "subject": "baby ducks",
+     "count": 3,
+     "place": "water pond",
+     "style": "watercolor painting"
+    },
+    "seen": {
+     "count": 3,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": true,
+     "why": ""
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  },
+  {
+   "case": "ducklings",
+   "try": 2,
+   "passed": false,
+   "output": {
+    "picture": "picture-v1-rerun/ducklings-2.jpg",
+    "labels": {
+     "subject": "baby ducks",
+     "count": 2,
+     "place": "water",
+     "style": "watercolor painting"
+    },
+    "seen": {
+     "count": 2,
+     "place": true,
+     "style": true,
+     "flaws": "none",
+     "usable": true
+    }
+   },
+   "marks": {
+    "file": {
+     "passed": true,
+     "why": ""
+    },
+    "count": {
+     "passed": false,
+     "why": "Asked for 3 (duckling), got 2."
+    },
+    "place": {
+     "passed": true,
+     "why": ""
+    },
+    "style": {
+     "passed": true,
+     "why": ""
+    },
+    "labels": {
+     "passed": true,
+     "why": ""
+    }
+   },
+   "quality": {
+    "passed": true,
+    "why": ""
+   }
+  }
+ ]
+}

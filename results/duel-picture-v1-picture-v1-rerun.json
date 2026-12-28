@@ -1,0 +1,532 @@
+{
+ "votes": [
+  {
+   "case": "beach-dogs",
+   "number": 1,
+   "newIsFirst": false,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The dogs' fur looks overly smooth and plastic-like, lacking natural texture. The paws are slightly indistinct and the water splash has a somewhat uniform, digital appearance. The background horizon line is slightly uneven.",
+    "flawsSecond": "The fur texture is more realistic and detailed. However, the background cliff is slightly blurry and the water splash around the paws is a bit less defined than in the first image.",
+    "winner": "second"
+   }
+  },
+  {
+   "case": "beach-dogs",
+   "number": 1,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The dogs' fur looks overly smooth and lacks natural texture. The water splash is somewhat indistinct and lacks the fine detail of individual droplets. The background is very blurry, which is typical for a shallow depth of field, but the overall image has a slightly 'melted' or overly polished look common in AI generation.",
+    "flawsSecond": "The dogs' faces are slightly distorted, particularly around the eyes and snout. The fur texture is also somewhat uniform. The water splash is a bit messy and lacks clarity. The background is also very blurry.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "beach-dogs",
+   "number": 2,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The rope connecting the dogs is a clear artifact, appearing as a strange, melted, and unnatural object that doesn't belong in the scene. The fur on the dogs also has a slightly smeared, plastic-like quality, lacking fine detail.",
+    "flawsSecond": "The dogs' anatomy is distorted and unrealistic. Their legs are fused together in an unnatural way, and their bodies are overly smooth and lack the fine texture of real fur. The background is also blurry and indistinct.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "beach-dogs",
+   "number": 2,
+   "newIsFirst": true,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The dogs' anatomy is distorted and unnatural. The left dog's front paws are fused together in an impossible way, and its tail is a strange, elongated shape. The right dog's paws are also oddly shaped and positioned. The fur texture looks somewhat melted or overly smooth in places, lacking realistic detail.",
+    "flawsSecond": "The dogs' anatomy is also flawed. The left dog's paws are unnaturally large and blocky. The right dog's paws are similarly distorted. The rope connecting them is a strange, thick, and somewhat indistinct object that doesn't look like a typical dog toy. The fur texture is also less detailed and appears a bit smoother than in a real photograph.",
+    "winner": "second"
+   }
+  },
+  {
+   "case": "red-bicycle",
+   "number": 1,
+   "newIsFirst": false,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The bicycle's front wheel spokes are distorted and smeared, appearing as a blurry, melted mess rather than distinct lines. The handlebars and basket also have a slightly unnatural, warped look.",
+    "flawsSecond": "The bicycle's front wheel spokes are similarly distorted and smeared, lacking definition. The basket appears to be a generic placeholder texture rather than a specific woven material.",
+    "winner": "second"
+   }
+  },
+  {
+   "case": "red-bicycle",
+   "number": 1,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The bicycle's frame has a slight smudge or imperfection near the seat post, and the basket appears slightly less detailed than the rest of the bike.",
+    "flawsSecond": "The bicycle's frame is unnaturally thin and lacks structural integrity, appearing melted or overly simplified. The basket is also poorly rendered, looking like a flat red rectangle rather than a woven object.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "red-bicycle",
+   "number": 2,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The bicycle's frame has a strange, melted, or smeared appearance, particularly around the bottom bracket and chain area, where the red paint looks like it's dripping or blending into the background. The spokes also appear slightly distorted and lack sharp definition.",
+    "flawsSecond": "The bicycle's frame is unnaturally thin and lacks the structural thickness of a real bike. The front wheel is completely missing, replaced by a distorted, wireframe-like shape. The handlebars and basket are also poorly formed and look like they are melting into the frame.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "red-bicycle",
+   "number": 2,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The bicycle's frame has a strange, melted, or smeared appearance, particularly around the seat post and rear triangle. The spokes on the wheels are also distorted and lack clear definition, giving the image an unnatural, AI-generated look.",
+    "flawsSecond": "The bicycle's frame is unnaturally thin and lacks structural integrity, appearing to melt or stretch. The front wheel is positioned incorrectly, and the handlebars are misaligned. The basket is also oddly shaped and lacks detail.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "cupcakes",
+   "number": 1,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "none",
+    "flawsSecond": "none",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "cupcakes",
+   "number": 1,
+   "newIsFirst": true,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The cupcakes in the first image have an unnatural, overly smooth, and slightly melted appearance. The frosting lacks the typical texture of piped icing, looking more like a glossy, artificial coating. The colors are also somewhat flat and lack depth. The lighting is also very flat and artificial.",
+    "flawsSecond": "The cupcakes in the second image are also slightly unrealistic. The frosting swirls are too perfect and uniform, lacking the slight irregularities of hand-piped icing. The colors are also very saturated and lack subtle shading or texture.",
+    "winner": "second"
+   }
+  },
+  {
+   "case": "cupcakes",
+   "number": 2,
+   "newIsFirst": false,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The cupcakes in the first image appear slightly melted and smeared, particularly the white frosting on the top cupcake which lacks defined swirls. The decorations also look somewhat artificial and poorly placed.",
+    "flawsSecond": "The cupcakes in the second image are very clean and well-defined. However, the request asked for 'three cupcakes', but there are actually four cupcakes visible on the plate.",
+    "winner": "second"
+   }
+  },
+  {
+   "case": "cupcakes",
+   "number": 2,
+   "newIsFirst": true,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The cupcakes in the first image appear slightly melted or smeared, particularly the frosting on the back cupcake which looks less defined. The lighting is also somewhat harsh, creating deep shadows.",
+    "flawsSecond": "The cupcakes in the second image are very clean and detailed, but the request asked for 'blue plate', while the plate is a soft pastel blue/teal. The cupcakes themselves are also very detailed and well-lit.",
+    "winner": "second"
+   }
+  },
+  {
+   "case": "lighthouse",
+   "number": 1,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The lighthouse structure is slightly distorted and lacks architectural detail. The small house next to it appears somewhat melted into the rocks. The foreground vegetation is a bit indistinct and lacks clear definition.",
+    "flawsSecond": "The lighthouse is very clean and well-defined, but the island it sits on is extremely simplified and lacks texture. The sun is rendered as a harsh, glowing orb that feels a bit unnatural compared to the rest of the sky.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "lighthouse",
+   "number": 1,
+   "newIsFirst": true,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The lighthouse is structurally flawed; the base is a solid, indistinct mass that melts into the rock, lacking architectural definition. The windows are barely visible smudges. The surrounding vegetation is a flat, indistinct blob. The birds are abstract shapes rather than distinct forms.",
+    "flawsSecond": "The lighthouse is structurally sound and detailed, with a clear lantern room, gallery, and base. However, the small keeper's house next to it is slightly misaligned and lacks detail. The rocks in the foreground are very sharp and angular, contrasting with the softer watercolor style.",
+    "winner": "second"
+   }
+  },
+  {
+   "case": "lighthouse",
+   "number": 2,
+   "newIsFirst": false,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The lighthouse structure is somewhat indistinct and lacks clear architectural definition. The windows are poorly rendered, appearing as simple dark shapes rather than distinct glass panes. The vegetation on the cliff is a bit blurry and lacks clear detail. The overall composition feels slightly less cohesive.",
+    "flawsSecond": "The lighthouse structure is very clear and well-defined, with distinct windows and a detailed lantern room. However, the vegetation at the base is a bit indistinct and blends into the rock. The watercolor technique is very smooth, which might be seen as lacking texture.",
+    "winner": "second"
+   }
+  },
+  {
+   "case": "lighthouse",
+   "number": 2,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The lighthouse structure is somewhat indistinct and lacks clear architectural definition. The base is blurry and merges with the rocks, making it look like it's melting into the ground. The windows are simple rectangles without much detail. The vegetation at the base is a vague green blob rather than distinct plants.",
+    "flawsSecond": "The lighthouse has a more defined structure, but the windows are oddly shaped and asymmetrical. The vegetation on the right side is very dense and obscures the base of the tower. The rocks in the foreground are very smooth and lack realistic texture, appearing more like a painted shape than actual stone.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "kayaks",
+   "number": 1,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The reflections in the water are unnaturally distorted and smeared, particularly on the right side where the trees are. The lighting has a heavy, artificial vignette effect that darkens the corners significantly. The details on the kayaks (like the seat and bungee cords) are slightly blurry and lack sharpness.",
+    "flawsSecond": "The reflections in the water are extremely perfect and mirror-like, which is physically unrealistic for a lake with ripples. The lighting is overly bright and uniform, lacking natural shadows and depth. The details on the kayaks are very clean but lack texture.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "kayaks",
+   "number": 1,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The reflections in the water are unnaturally perfect and mirror-like, lacking the subtle ripples and distortions of real water. The background vegetation appears slightly blurry and lacks fine detail, giving it a somewhat 'melted' or overly smooth appearance. The lighting is very uniform, creating a slightly artificial look.",
+    "flawsSecond": "The perspective is a direct top-down view, which is a specific stylistic choice but not the standard 'photograph' implied by the request. The water surface is extremely smooth and lacks natural texture. The reflections of the trees on the right are somewhat distorted and lack clarity. The overall color grading is very saturated and high-contrast, which can be seen as an artistic filter rather than a clean photograph.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "kayaks",
+   "number": 2,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The kayaks have an unnatural, melted appearance at the bow and stern, lacking distinct hull lines. The reflections are overly smooth and lack texture. The background trees have a repetitive, patterned texture typical of AI generation.",
+    "flawsSecond": "The kayaks in the foreground are slightly distorted and lack realistic detail. The background kayak is positioned unnaturally far away and appears somewhat indistinct. The lighting is dramatic but slightly over-processed.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "kayaks",
+   "number": 2,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The reflection of the kayaks on the water is unnaturally distorted and smeared, appearing like melted plastic rather than a clear reflection. The texture of the rocks in the foreground also looks slightly artificial and lacks fine detail.",
+    "flawsSecond": "The reflection of the kayaks is extremely perfect and symmetrical, which is physically unrealistic for this type of water. The trees in the background have a repetitive, patterned look typical of AI generation, and the overall lighting is flat.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "sleeping-cat",
+   "number": 1,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The cat's face is slightly asymmetrical and the eyes are not perfectly aligned. The whiskers are a bit messy and don't follow a natural pattern. The fur texture is a bit too uniform in some areas, lacking the subtle variations you'd expect in a realistic drawing.",
+    "flawsSecond": "The cat's face is very symmetrical, which is a bit unnatural. The whiskers are also a bit too perfect and uniform. The fur texture is a bit too smooth and lacks the subtle variations you'd expect in a realistic drawing.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "sleeping-cat",
+   "number": 1,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The cat's face is slightly blurry and lacks sharp definition. The background has a strange, swirling radial blur effect that feels unnatural for a pencil drawing. The window frame lines are repetitive and slightly indistinct.",
+    "flawsSecond": "The cat's eyes are unnaturally large and have a glossy, plastic-like reflection that doesn't fit the medium. The whiskers are a bit sparse and the fur texture on the paws is less detailed than the rest of the body.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "sleeping-cat",
+   "number": 2,
+   "newIsFirst": false,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The cat's anatomy is distorted; its head is disproportionately large and its body is unnaturally elongated and thin. The texture of the fur is smeared and lacks definition, appearing like a blurry mass rather than individual strands. The paws are indistinct and lack structure.",
+    "flawsSecond": "The cat's anatomy is slightly off; its head is too large relative to its body, and its paws are disproportionately small. The fur texture is overly smooth and lacks the fine detail of individual hairs, giving it a somewhat plastic or 'melted' appearance.",
+    "winner": "second"
+   }
+  },
+  {
+   "case": "sleeping-cat",
+   "number": 2,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The cat's face is slightly distorted, with the eyes appearing as two separate, somewhat misaligned shapes rather than a cohesive closed-eye feature. The whiskers are also a bit indistinct and blend into the fur. The overall texture is very smooth, lacking the fine, individual hair strokes that give a realistic pencil drawing its depth.",
+    "flawsSecond": "The cat's body is slightly elongated and lacks the natural curvature of a sleeping cat. The paws are somewhat simplified and lack the detailed pads and claws seen in a more refined drawing. The background elements, like the window frame and the view outside, are a bit generic and lack specific detail.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "balloons",
+   "number": 1,
+   "newIsFirst": false,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The balloons lack visible strings and appear to be floating without any tether. The shadows on the grass are very large and indistinct, suggesting a lack of depth or a specific light source that isn't clearly defined. The overall composition feels slightly off, as if the balloons are just placed there.",
+    "flawsSecond": "The balloons have thin, white strings attached, which adds a nice detail. However, the reflection in the water is not perfectly symmetrical or realistic, and the background trees and building are slightly blurred, which could be due to a shallow depth of field or an artifact from the image generation process.",
+    "winner": "second"
+   }
+  },
+  {
+   "case": "balloons",
+   "number": 1,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The reflection in the water is unnaturally perfect and lacks the subtle ripples or distortion of real water. The balloons themselves appear slightly too smooth and uniform, lacking the tiny imperfections of real latex. The transition between the real scene and the reflection is a bit abrupt.",
+    "flawsSecond": "The shadows on the grass are very large and have an unnatural, almost liquid-like texture that doesn't quite match the light source. The path on the right has a slightly repetitive, tiled texture that looks a bit artificial.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "balloons",
+   "number": 2,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The balloons in the foreground appear to be floating on the surface of the water rather than in the air. Their reflections are distorted and smeared, blending into the water's texture in an unnatural way. The balloons in the background also have slightly irregular, melted edges.",
+    "flawsSecond": "The balloons are extremely large and dominate the frame, making the 'park' setting feel less like a background and more like a backdrop. The ribbons are very thin and lack detail. The sky is a flat, uniform color.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "balloons",
+   "number": 2,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The balloons have an unnatural, overly smooth, and slightly melted appearance. The ribbons are thin and lack realistic texture. The lighting is very flat and uniform, giving the image a slightly artificial or AI-generated look.",
+    "flawsSecond": "The balloons are floating in a way that defies physics, with some appearing to be submerged or floating on the water's surface. The reflections in the water are distorted and inconsistent. The overall image has a hazy, low-contrast quality that makes details less sharp.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "ramen",
+   "number": 1,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The egg yolk in the second half of the egg is unnaturally bright green and lacks texture, looking like a plastic toy. The broth has a slightly oily, smeared appearance. The overall lighting is very smooth and lacks natural imperfections.",
+    "flawsSecond": "The chopsticks are slightly misaligned and have an unnatural sheen. The texture of the noodles is somewhat repetitive. The overall image is cleaner but lacks the subtle imperfections of a real photograph.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "ramen",
+   "number": 1,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The chopsticks are rendered with an unnatural, glossy, and slightly melted appearance, lacking realistic texture. The seaweed and green onions also have a slightly 'plastic' or overly smooth look.",
+    "flawsSecond": "The egg yolk in the small cup is unnaturally dark and lacks detail. The egg white on the side of the plate has an overly vibrant, almost glowing green yolk center that is unrealistic. The overall lighting is very flat and uniform.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "ramen",
+   "number": 2,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The chopsticks are unnaturally thin and lack realistic texture. The green onions appear slightly melted or overly smooth, lacking crisp detail. The overall lighting is a bit flat.",
+    "flawsSecond": "The meat topping looks somewhat indistinct and lacks clear texture. The broccoli florets have an unnatural, slightly glossy sheen. The egg yolks are perfectly uniform, which can look artificial.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "ramen",
+   "number": 2,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The egg yolks are unnaturally perfect and glowing, the meat looks like a texture map rather than real food, and the broccoli has an overly smooth, plastic-like sheen. The overall composition feels slightly 'too perfect' and digitally rendered.",
+    "flawsSecond": "The chopsticks are slightly misaligned and the green garnish (scallions) appears a bit clumped and unnatural. The lighting is also slightly flat.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "snow-cabin",
+   "number": 1,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The windows have strange, melted, or smeared shapes. The roofline is slightly irregular. The trees in the background have an unnatural, blurry texture.",
+    "flawsSecond": "The roof has a strange, unnatural green stripe. The porch railing is blurry and indistinct. The snow in the foreground has an overly smooth, plastic-like texture.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "snow-cabin",
+   "number": 1,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The cabin's roofline is slightly irregular and the eaves appear a bit melted or smeared. The windows have a slightly unnatural, glowing quality that feels a bit too perfect. The porch railing is somewhat indistinct.",
+    "flawsSecond": "The cabin's structure is very clean but lacks some of the rustic texture of real wood. The windows are perfectly symmetrical and lack the subtle imperfections of real glass. The overall lighting is very smooth and lacks some of the atmospheric depth.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "snow-cabin",
+   "number": 2,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The trees on the right side have an unnatural, repetitive texture that looks like a digital pattern rather than individual branches. The snow on the roof has a slightly smeared, plastic-like appearance. The porch railing design is somewhat generic and lacks fine detail.",
+    "flawsSecond": "The cabin's structure is slightly distorted, particularly the roofline and the windows, which appear a bit too uniform and blocky. The foreground snow has some strange, melted-looking artifacts near the bottom right. The trees on the left also have a slightly repetitive, patterned look.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "snow-cabin",
+   "number": 2,
+   "newIsFirst": true,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The cabin's roofline and structure appear slightly warped and unnatural. The windows have an overly smooth, plastic-like texture. The snow on the trees lacks fine detail and looks somewhat smeared. The foreground snow has strange, melted-looking patches and unnatural dark shapes that don't fit the scene.",
+    "flawsSecond": "The cabin's porch railing has a repetitive, slightly unnatural pattern. The snow on the trees is very uniform and lacks some of the chaotic, heavy accumulation seen in nature. The sky is a very smooth gradient with stars that are somewhat evenly spaced.",
+    "winner": "second"
+   }
+  },
+  {
+   "case": "coffee-cups",
+   "number": 1,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The spoon handle is unnaturally fused with the saucer, appearing melted or smeared into the ceramic. The coffee in the cup has an overly uniform, flat black appearance, lacking the subtle surface texture of real liquid.",
+    "flawsSecond": "The cup in the foreground is missing its handle, which is a significant structural flaw. The coffee in the background cup appears as a flat, dark brown layer without any visible liquid surface or crema.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "coffee-cups",
+   "number": 1,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The cup in the foreground is missing its contents (it's empty), which contradicts the request for 'coffee cups'. The handle on the background cup appears to be floating or incorrectly positioned. The overall image has a slightly blurry, low-resolution quality.",
+    "flawsSecond": "The cup in the foreground is also empty. The spoon is placed in an unnatural, awkward position. The composition is a bit cluttered with the separate sugar bowl and spoon.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "coffee-cups",
+   "number": 2,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The handle on the left cup is unnaturally thin and slightly misshapen, appearing somewhat melted or poorly formed. The rim of the cup also looks a bit uneven and lacks the crisp definition of a real object.",
+    "flawsSecond": "The handle on the right cup is disproportionately large and thick, looking more like a plastic toy than a ceramic cup. The saucers have an overly smooth, almost plastic-like texture, and the reflections on the table are too perfect and uniform, giving the scene an artificial, AI-generated quality.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "coffee-cups",
+   "number": 2,
+   "newIsFirst": true,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The rims of the cups are unnaturally thick and distorted, appearing melted or smeared. The handles are also oddly shaped and lack realistic detail.",
+    "flawsSecond": "The rims of the cups are slightly uneven and lack the fine detail of real ceramic. The lighting is very flat, making the objects look somewhat plastic.",
+    "winner": "second"
+   }
+  },
+  {
+   "case": "desert-balloon",
+   "number": 1,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The balloon's envelope has a strange, melted texture where the colors blend into each other rather than forming distinct panels. The basket is also somewhat indistinct and lacks clear structural detail.",
+    "flawsSecond": "The balloon's envelope has a very strange, almost liquid or melted appearance, with colors bleeding into one another in an unnatural way. The basket is also very small and lacks clear detail.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "desert-balloon",
+   "number": 1,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The balloon's fabric texture is overly smooth and lacks the fine, woven detail of a real balloon. The basket is indistinct and blurry. The ground texture is repetitive and lacks natural variation.",
+    "flawsSecond": "The balloon's pattern is geometric and unnatural, resembling a quilt or a digital pattern rather than fabric panels. The basket is a blocky, pixelated cube. The landscape features strange, unnatural rock formations that look like liquid or melted plastic.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "desert-balloon",
+   "number": 2,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The hot air balloon's envelope has a strange, melted texture where the colors blend into each other without clear seams. The basket is indistinct and lacks detail. The landscape features some repetitive, slightly smeared rock formations.",
+    "flawsSecond": "The hot air balloon's envelope has a very strange, almost melted or liquid-like texture, especially on the left side. The basket is also somewhat indistinct. The landscape has some repetitive, slightly smeared rock formations.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "desert-balloon",
+   "number": 2,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The balloon's envelope has a strange, melted texture where the colors blend into each other rather than forming distinct panels. The basket is also somewhat indistinct and lacks clear structural detail.",
+    "flawsSecond": "The balloon's envelope has a very strange, almost liquid-like texture where the colors seem to be dripping or melting downwards. The basket is also very small and lacks clear detail.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "ducklings",
+   "number": 1,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The ducklings' heads and beaks are slightly misshapen and lack clear definition. The watercolor texture is very heavy, making the subjects look a bit 'melted' or smeared together with the background. The reflections are also quite abstract and indistinct.",
+    "flawsSecond": "The ducklings' heads are extremely fluffy and lack facial features like eyes and beaks, appearing more like yellow blobs. The watercolor style is very dominant, with large, uncontrolled patches of color that obscure the subjects. The reflections are also very abstract.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "ducklings",
+   "number": 1,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The bubbles on the left are inconsistent in shape and size, appearing somewhat melted or smeared. The reflections in the water are a bit indistinct and lack sharp definition.",
+    "flawsSecond": "The reflections in the water are overly dark and lack detail, appearing almost like a solid black shape rather than a reflection. The background foliage is slightly indistinct and lacks clear structure.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "ducklings",
+   "number": 2,
+   "newIsFirst": false,
+   "newWins": false,
+   "verdict": {
+    "flawsFirst": "The ducklings' heads and beaks are slightly distorted and lack clear definition. The water ripples are somewhat indistinct and blend into the background in a way that feels less structured. The overall composition is a bit softer and less detailed.",
+    "flawsSecond": "The ducklings' reflections in the water are overly sharp and geometric, almost like digital artifacts rather than natural water reflections. The beaks are slightly misshapen and the fur texture is a bit too uniform and smooth.",
+    "winner": "first"
+   }
+  },
+  {
+   "case": "ducklings",
+   "number": 2,
+   "newIsFirst": true,
+   "newWins": true,
+   "verdict": {
+    "flawsFirst": "The reflections in the water are distorted and unnatural, appearing as flat, blocky shapes rather than fluid ripples. The background is overly dark and lacks texture, making the scene feel somewhat flat and artificial.",
+    "flawsSecond": "The reflections are more realistic and fluid, but the background vegetation is slightly over-saturated and lacks clear definition. The composition is a bit loose, with the ducks appearing slightly separated.",
+    "winner": "first"
+   }
+  }
+ ]
+}
